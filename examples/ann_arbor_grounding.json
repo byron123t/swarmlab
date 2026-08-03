@@ -1,0 +1,336 @@
+{
+  "schema": "swarmlab-grounding-v1",
+  "as_of": "2026-08-01",
+  "jurisdiction": "Ann Arbor, Michigan",
+  "sources": {
+    "census-quickfacts": {
+      "publisher": "U.S. Census Bureau",
+      "url": "https://www.census.gov/quickfacts/fact/table/annarborcitymichigan/HSG860224",
+      "type": "official_statistics",
+      "accessed_at": "2026-08-01"
+    },
+    "a2-open-data": {
+      "publisher": "City of Ann Arbor",
+      "url": "https://data.a2gov.org/",
+      "type": "official_open_data_portal",
+      "accessed_at": "2026-08-01"
+    },
+    "a2-mayor": {
+      "publisher": "City of Ann Arbor",
+      "url": "https://www.a2gov.org/city-council/mayor-christopher-taylor/",
+      "type": "official_biography",
+      "accessed_at": "2026-08-01"
+    },
+    "a2-housing-commission": {
+      "publisher": "Ann Arbor Housing Commission",
+      "url": "https://www.a2gov.org/housing-commission/",
+      "type": "official_city_program",
+      "accessed_at": "2026-08-01"
+    },
+    "a2zero": {
+      "publisher": "City of Ann Arbor Office of Sustainability and Innovations",
+      "url": "https://www.a2gov.org/sustainability-innovations-home/carbon-neutrality-home/",
+      "type": "official_city_program",
+      "accessed_at": "2026-08-01"
+    },
+    "a2-farmers-market": {
+      "publisher": "City of Ann Arbor Parks and Recreation",
+      "url": "https://www.a2gov.org/parks-and-recreation/parks-and-places/ann-arbor-farmers-market/",
+      "type": "official_place_information",
+      "accessed_at": "2026-08-01"
+    },
+    "aadl": {
+      "publisher": "Ann Arbor District Library",
+      "url": "https://aadl.org/aboutus/downtown",
+      "type": "official_place_information",
+      "accessed_at": "2026-08-01"
+    },
+    "theride": {
+      "publisher": "Ann Arbor Area Transportation Authority",
+      "url": "https://www.theride.org/",
+      "type": "official_transit_information",
+      "accessed_at": "2026-08-01"
+    },
+    "rabhi-platform": {
+      "publisher": "Yousef Rabhi campaign",
+      "url": "https://www.voteyousef.com/platform",
+      "type": "candidate_campaign",
+      "accessed_at": "2026-08-01"
+    },
+    "rabhi-about": {
+      "publisher": "Yousef Rabhi campaign",
+      "url": "https://www.voteyousef.com/",
+      "type": "candidate_campaign",
+      "accessed_at": "2026-08-01"
+    },
+    "rabhi-endorsements": {
+      "publisher": "Yousef Rabhi campaign",
+      "url": "https://www.voteyousef.com/endorsements",
+      "type": "candidate_campaign",
+      "accessed_at": "2026-08-01"
+    },
+    "taylor-campaign": {
+      "publisher": "Christopher Taylor campaign",
+      "url": "https://www.taylorforannarbor.com/",
+      "type": "candidate_campaign",
+      "accessed_at": "2026-08-01"
+    },
+    "taylor-endorsements": {
+      "publisher": "Christopher Taylor campaign",
+      "url": "https://www.taylorforannarbor.com/endorsements",
+      "type": "candidate_campaign",
+      "accessed_at": "2026-08-01"
+    },
+    "wemu-june24-forum": {
+      "publisher": "89.1 WEMU",
+      "url": "https://www.wemu.org/wemu-news/2026-06-25/ann-arbor-mayoral-candidates-trade-barbs-at-lwv-debate",
+      "type": "local_news_report",
+      "published_at": "2026-06-25"
+    },
+    "vote411": {
+      "publisher": "League of Women Voters Education Fund",
+      "url": "https://onyourballot.vote411.org/m/race-detail.do?id=28435793",
+      "type": "nonpartisan_voter_guide",
+      "accessed_at": "2026-08-01"
+    },
+    "washtenaw-campaign-finance": {
+      "publisher": "Washtenaw County Elections",
+      "url": "https://www.washtenaw.org/308/Committee-Forms-and-Resources",
+      "type": "official_campaign_finance_index",
+      "accessed_at": "2026-08-01"
+    }
+  },
+  "facts": [
+    {
+      "id": "aa-population-2024",
+      "label": "July 2024 population estimate",
+      "text": "The July 2024 population estimate for Ann Arbor is 122,925.",
+      "value": 122925,
+      "as_of": "2024-07-01",
+      "topics": ["population"],
+      "source_ids": ["census-quickfacts"]
+    },
+    {
+      "id": "taylor-incumbency-since-2014",
+      "label": "Taylor incumbency",
+      "text": "The City of Ann Arbor reports that Christopher Taylor has served as mayor since November 2014.",
+      "as_of": "2026-08-01",
+      "topics": ["incumbency", "city government"],
+      "source_ids": ["a2-mayor"]
+    },
+    {
+      "id": "aa-median-income",
+      "label": "Median household income",
+      "text": "The cited Census profile reports median household income of $82,212.",
+      "value": 82212,
+      "unit": "USD",
+      "topics": ["affordability", "income"],
+      "source_ids": ["census-quickfacts"]
+    },
+    {
+      "id": "aa-median-rent",
+      "label": "Median gross rent",
+      "text": "The cited Census profile reports median gross rent of $1,649.",
+      "value": 1649,
+      "unit": "USD per month",
+      "topics": ["housing", "rent", "affordability"],
+      "source_ids": ["census-quickfacts"]
+    },
+    {
+      "id": "aa-median-home-value",
+      "label": "Median owner-occupied home value",
+      "text": "The cited Census profile reports a median owner-occupied home value of $453,400.",
+      "value": 453400,
+      "unit": "USD",
+      "topics": ["housing", "homeownership", "affordability"],
+      "source_ids": ["census-quickfacts"]
+    },
+    {
+      "id": "aa-owner-occupied",
+      "label": "Owner-occupied housing rate",
+      "text": "The cited Census profile reports an owner-occupied housing rate of 45.5 percent.",
+      "value": 0.455,
+      "topics": ["housing", "homeownership"],
+      "source_ids": ["census-quickfacts"]
+    },
+    {
+      "id": "aa-broadband",
+      "label": "Broadband subscription",
+      "text": "The cited Census profile reports broadband subscription in 93.9 percent of households.",
+      "value": 0.939,
+      "topics": ["broadband", "digital access"],
+      "source_ids": ["census-quickfacts"]
+    },
+    {
+      "id": "aa-affordable-housing-goal",
+      "label": "Housing Commission expansion goal",
+      "text": "The Ann Arbor Housing Commission describes a goal of adding 1,500 affordable units.",
+      "value": 1500,
+      "topics": ["housing", "affordability"],
+      "source_ids": ["a2-housing-commission"]
+    },
+    {
+      "id": "aa-a2zero-2030",
+      "label": "A2ZERO target",
+      "text": "Ann Arbor's adopted A2ZERO plan targets community-wide carbon neutrality by 2030.",
+      "value": 2030,
+      "topics": ["climate", "energy", "transportation"],
+      "source_ids": ["a2zero"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "rabhi-public-housing-plan",
+      "speaker": "Yousef Rabhi campaign",
+      "subject": "housing policy",
+      "text": "The campaign proposes revenue bonding, public land, Housing Commission expansion, community land trusts, cooperatives, and social housing for permanent affordability.",
+      "status": "attributed_claim",
+      "source_ids": ["rabhi-platform", "vote411"]
+    },
+    {
+      "id": "rabhi-public-services-plan",
+      "speaker": "Yousef Rabhi campaign",
+      "subject": "city services and infrastructure",
+      "text": "The campaign proposes more in-house public work, less consultant overhead, infrastructure repair, and public progress tracking.",
+      "status": "attributed_claim",
+      "source_ids": ["rabhi-platform", "vote411"]
+    },
+    {
+      "id": "rabhi-public-power-plan",
+      "speaker": "Yousef Rabhi campaign",
+      "subject": "municipal power",
+      "text": "The campaign supports a municipally owned power solution and presents public ownership as a route to renewable energy, reliability, and accountability.",
+      "status": "attributed_claim",
+      "source_ids": ["rabhi-platform"]
+    },
+    {
+      "id": "rabhi-public-service-biography",
+      "speaker": "Yousef Rabhi campaign",
+      "subject": "candidate biography",
+      "text": "The campaign describes Rabhi as Ann Arbor-raised with sixteen years of county and state public service, including House Democratic leadership.",
+      "status": "corroborated",
+      "source_ids": ["rabhi-about", "vote411"]
+    },
+    {
+      "id": "taylor-city-services-claim",
+      "speaker": "Christopher Taylor campaign",
+      "subject": "city services",
+      "text": "The campaign emphasizes police, fire, road, water, sewer, waste, stormwater, and balanced-budget delivery.",
+      "status": "attributed_claim",
+      "source_ids": ["taylor-campaign"]
+    },
+    {
+      "id": "taylor-affordable-housing-claim",
+      "speaker": "Christopher Taylor campaign",
+      "subject": "affordable housing",
+      "text": "The campaign claims more than 1,200 permanent affordable units built or in the pipeline and highlights renter protections and the affordable-housing millage.",
+      "status": "attributed_claim",
+      "source_ids": ["taylor-campaign"]
+    },
+    {
+      "id": "taylor-road-investment-claim",
+      "speaker": "Christopher Taylor campaign",
+      "subject": "road investment",
+      "text": "The campaign claims Ann Arbor invested $220 million in roads over four years and identified further state-supported work.",
+      "status": "attributed_claim",
+      "source_ids": ["taylor-campaign", "a2-open-data"]
+    },
+    {
+      "id": "taylor-seu-claim",
+      "speaker": "Christopher Taylor campaign",
+      "subject": "Sustainable Energy Utility",
+      "text": "The campaign presents the Sustainable Energy Utility as an incremental route to local solar, batteries, renewable power, and reliability.",
+      "status": "attributed_claim",
+      "source_ids": ["taylor-campaign", "a2zero"]
+    },
+    {
+      "id": "taylor-public-service-biography",
+      "speaker": "Christopher Taylor campaign",
+      "subject": "candidate biography",
+      "text": "The campaign describes Taylor's university, cooperative-housing, legal, family, and long-term Ann Arbor ties alongside his incumbency.",
+      "status": "corroborated",
+      "source_ids": ["taylor-campaign", "vote411"]
+    },
+    {
+      "id": "rabhi-dark-mailer-implication",
+      "speaker": "Yousef Rabhi",
+      "subject": "dark-money mailer attacking Rabhi",
+      "text": "At the June forum, Rabhi argued that the timing of the dark-money mailer and Taylor's campaign mail should raise questions about a connection.",
+      "status": "disputed",
+      "source_ids": ["wemu-june24-forum"]
+    },
+    {
+      "id": "taylor-dark-mailer-denial",
+      "speaker": "Christopher Taylor",
+      "subject": "dark-money mailer attacking Rabhi",
+      "text": "Taylor said the dark-money mailer was not linked to his campaign.",
+      "status": "denied",
+      "source_ids": ["wemu-june24-forum"]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "taylor-platform-critique-quote",
+      "speaker": "Christopher Taylor",
+      "subject": "criticism of Rabhi's platform specificity",
+      "text": "It's all fist! It's all bullhorn! It's all bluster! There's nothing there!",
+      "status": "attributed_claim",
+      "source_ids": ["wemu-june24-forum"]
+    }
+  ],
+  "endorsements": [
+    {
+      "id": "taylor-whitmer-endorsement",
+      "candidate": "taylor",
+      "speaker": "Governor Gretchen Whitmer",
+      "text": "Taylor's campaign site publishes Whitmer's endorsement and her praise for housing, water infrastructure, and road work.",
+      "status": "attributed_claim",
+      "source_ids": ["taylor-endorsements"]
+    },
+    {
+      "id": "taylor-slotkin-endorsement",
+      "candidate": "taylor",
+      "speaker": "Senator Elissa Slotkin",
+      "text": "Taylor's campaign site publishes Slotkin's endorsement and her praise for housing, workers, and resistance to federal overreach.",
+      "status": "attributed_claim",
+      "source_ids": ["taylor-endorsements"]
+    },
+    {
+      "id": "rabhi-labor-endorsements",
+      "candidate": "rabhi",
+      "speaker": "Labor organizations listed by the Rabhi campaign",
+      "text": "Rabhi's campaign endorsement page lists labor support; the simulation preserves this as a campaign-published endorsement record.",
+      "status": "attributed_claim",
+      "source_ids": ["rabhi-endorsements"]
+    }
+  ],
+  "places": [
+    {
+      "id": "aa-public-library",
+      "label": "Ann Arbor District Library Downtown",
+      "text": "The downtown public library is a configured civic gathering and information location.",
+      "source_ids": ["aadl"]
+    },
+    {
+      "id": "aa-farmers-market",
+      "label": "Ann Arbor Farmers Market",
+      "text": "The city describes the Farmers Market as a longstanding local market with Michigan vendors.",
+      "source_ids": ["a2-farmers-market"]
+    },
+    {
+      "id": "aa-transit",
+      "label": "TheRide bus network",
+      "text": "The Ann Arbor Area Transportation Authority operates the configured local bus network.",
+      "source_ids": ["theride"]
+    }
+  ],
+  "past_events": [
+    {
+      "id": "lwv-june24-forum",
+      "label": "June 24 Ann Arbor mayoral candidate forum",
+      "text": "The League of Women Voters forum at the downtown library included both candidates and questions about housing, municipal power, and campaign finance.",
+      "as_of": "2026-06-24",
+      "source_ids": ["wemu-june24-forum", "vote411"]
+    }
+  ]
+}

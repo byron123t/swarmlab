@@ -1,0 +1,86 @@
+{
+  "name": "ann-arbor-older-skewed-summer-counterfactual",
+  "platform": "facebook_style_feed",
+  "seed": 20260731,
+  "agents": 600,
+  "rounds": 12,
+  "activation_probability": 0.3,
+  "network_degree": 10,
+  "network_traits": ["age_band", "student", "home_language"],
+  "post_probability": 0.1,
+  "max_feed_items": 5,
+  "message_lifetime_rounds": 4,
+  "baseline": {"mean": 0.0, "sd": 0.24},
+  "population_adjustments": [
+    {
+      "id": "adult-audience-only",
+      "when": {"age_band": "under_18"},
+      "factor": 0.0,
+      "basis": "The simulated social-media audience is adults only."
+    },
+    {
+      "id": "summer-undergraduate-presence",
+      "when": {"student_level": "undergraduate"},
+      "factor": 0.01,
+      "basis": "User-specified near-absence of undergraduates during the modeled summer week."
+    },
+    {
+      "id": "summer-graduate-presence",
+      "when": {"student_level": "graduate_or_professional"},
+      "factor": 0.12,
+      "basis": "Graduate and professional students retain a larger summer presence than undergraduates; this remains a scenario assumption."
+    },
+    {
+      "id": "summer-young-nonstudent-presence",
+      "when": {"age_band": "18_24", "student": "not_enrolled"},
+      "factor": 0.2,
+      "basis": "User-specified older-skewed locale assumption; not a measured citywide summer rate."
+    },
+    {
+      "id": "summer-25-34-nonstudent-presence",
+      "when": {"age_band": "25_34", "student": "not_enrolled"},
+      "factor": 0.45,
+      "basis": "User-specified older-skewed locale assumption; not a measured citywide summer rate."
+    },
+    {
+      "id": "summer-35-44-presence",
+      "when": {"age_band": "35_44"},
+      "factor": 0.7,
+      "basis": "User-specified older-skewed locale assumption; not a measured citywide summer rate."
+    },
+    {
+      "id": "summer-45-54-presence",
+      "when": {"age_band": "45_54"},
+      "factor": 0.9,
+      "basis": "User-specified older-skewed locale assumption; not a measured citywide summer rate."
+    }
+  ],
+  "segment_effects": [],
+  "interest_rules": [],
+  "interventions": [
+    {
+      "id": "reliability-frame",
+      "round": 2,
+      "source": "scenario-input",
+      "text": "Reliable local transportation can help residents reach healthcare, shops, and community services safely.",
+      "stance": 0.5,
+      "intensity": 0.22,
+      "credibility": 0.62,
+      "reach": 0.55
+    },
+    {
+      "id": "cost-question",
+      "round": 6,
+      "source": "scenario-input",
+      "text": "Would the local transportation plan improve service enough to justify its cost?",
+      "stance": 0.08,
+      "intensity": 0.1,
+      "credibility": 0.55,
+      "reach": 0.35
+    }
+  ],
+  "report_traits": ["age_band", "student", "student_level", "race", "home_language"],
+  "min_cohort_agents": 10,
+  "log_exposures": false,
+  "llm_sample_rate": 0.0
+}

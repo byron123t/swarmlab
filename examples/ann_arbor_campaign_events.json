@@ -1,0 +1,114 @@
+{
+  "schema": "swarmlab-campaign-events-v1",
+  "events": [
+    {
+      "id": "june24-forum-recap",
+      "round": 4,
+      "event_type": "prior_event_recap",
+      "title": "June 24 candidate forum recap resurfaces",
+      "summary": "A sourced recap of the June 24 League of Women Voters forum circulates again, focusing on housing, municipal power, and campaign finance.",
+      "simulated": false,
+      "topics": ["housing affordability", "municipal power", "campaign finance transparency"],
+      "reach": 0.3,
+      "attendance_probability": 0.035,
+      "max_opinion_effect": 0.018,
+      "message_intensity": 0.07,
+      "source_refs": ["lwv-june24-forum"],
+      "participants": {
+        "taylor": {
+          "performance_mean": 0.5,
+          "performance_sd": 0.04,
+          "statement": "Forum recap: Taylor emphasized delivered housing and city programs while challenging the specificity of Rabhi's plans."
+        },
+        "rabhi": {
+          "performance_mean": 0.5,
+          "performance_sd": 0.04,
+          "statement": "Forum recap: Rabhi emphasized public housing, municipal power, affordability, and questions about outside campaign spending."
+        }
+      }
+    },
+    {
+      "id": "simulated-policy-debate",
+      "round": 16,
+      "event_type": "debate",
+      "title": "SIMULATED policy debate",
+      "summary": "A simulated two-candidate debate focuses on housing delivery, public ownership, roads, utilities, and implementation tradeoffs.",
+      "simulated": true,
+      "topics": ["housing delivery", "public ownership", "roads", "utilities", "implementation"],
+      "reach": 0.41,
+      "attendance_probability": 0.1,
+      "max_opinion_effect": 0.042,
+      "message_intensity": 0.095,
+      "source_refs": ["aa-median-rent", "aa-median-home-value", "aa-affordable-housing-goal", "aa-a2zero-2030"],
+      "participants": {
+        "taylor": {
+          "performance_mean": 0.53,
+          "performance_sd": 0.1,
+          "statement": "Taylor argues for scaling existing housing, service, road, climate, and energy programs with measurable delivery timelines."
+        },
+        "rabhi": {
+          "performance_mean": 0.54,
+          "performance_sd": 0.1,
+          "statement": "Rabhi argues for permanently affordable public housing, public workers, municipal power, and stronger resident control over implementation."
+        }
+      }
+    },
+    {
+      "id": "simulated-taylor-town-hall",
+      "round": 25,
+      "event_type": "town_hall",
+      "title": "SIMULATED Taylor services town hall",
+      "summary": "A simulated town hall lets residents question Taylor about housing delivery, roads, water, climate programs, and administrative accountability.",
+      "simulated": true,
+      "topics": ["city services", "housing", "roads", "water", "climate programs"],
+      "reach": 0.28,
+      "attendance_probability": 0.075,
+      "max_opinion_effect": 0.03,
+      "message_intensity": 0.08,
+      "source_refs": ["aa-public-library", "aa-affordable-housing-goal", "aa-a2zero-2030"],
+      "participants": {
+        "taylor": {
+          "performance_mean": 0.55,
+          "performance_sd": 0.11,
+          "statement": "Taylor answers questions about service performance, project schedules, renter protections, road work, and the Sustainable Energy Utility."
+        }
+      }
+    },
+    {
+      "id": "simulated-rabhi-town-hall",
+      "round": 28,
+      "event_type": "town_hall",
+      "title": "SIMULATED Rabhi affordability town hall",
+      "summary": "A simulated town hall lets residents question Rabhi about public housing finance, municipal power, public workers, and implementation accountability.",
+      "simulated": true,
+      "topics": ["affordability", "public housing finance", "municipal power", "public services"],
+      "reach": 0.28,
+      "attendance_probability": 0.075,
+      "max_opinion_effect": 0.03,
+      "message_intensity": 0.08,
+      "source_refs": ["aa-public-library", "aa-median-rent", "aa-a2zero-2030"],
+      "participants": {
+        "rabhi": {
+          "performance_mean": 0.55,
+          "performance_sd": 0.11,
+          "statement": "Rabhi answers questions about revenue bonding, permanent affordability, public-service staffing, utility governance, and project accountability."
+        }
+      }
+    },
+    {
+      "id": "simulated-final-voter-qa",
+      "round": 40,
+      "event_type": "voter_information",
+      "title": "SIMULATED final voter-information Q&A",
+      "summary": "A neutral simulated Q&A recaps how to compare sourced claims, find candidate materials, and make a participation plan without endorsing either candidate.",
+      "simulated": true,
+      "topics": ["voter information", "source checking", "participation planning"],
+      "reach": 0.36,
+      "attendance_probability": 0.085,
+      "max_opinion_effect": 0.0,
+      "turnout_attention": 2,
+      "source_refs": ["vote411", "washtenaw-campaign-finance", "aa-public-library"],
+      "participants": {}
+    }
+  ]
+}

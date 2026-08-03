@@ -1,0 +1,523 @@
+{
+  "name": "ann-arbor-2026-democratic-mayoral-primary-synthetic",
+  "platform": "facebook_style_feed",
+  "seed": 20260731,
+  "run_variation": {
+    "enabled": true,
+    "seed_stride": 7919,
+    "note": "Dashboard restarts vary stochastic draws while each logged effective seed remains exactly replayable. CLI runs remain fixed-seed."
+  },
+  "agents": 600,
+  "persona_count": 72,
+  "logging": {
+    "trace_compression": "gzip",
+    "gzip_level": 6
+  },
+  "persona_catalog": "ann_arbor_detailed_personas.json",
+  "persona_portraits": {
+    "load_in_dashboard": false,
+    "defaults": {
+      "size": "1024x1024",
+      "quality": "medium",
+      "output_format": "jpeg"
+    }
+  },
+  "component_files": {
+    "grounding": "ann_arbor_grounding.json",
+    "persona_priors": "ann_arbor_persona_priors.json",
+    "campaign_events": "ann_arbor_campaign_events.json"
+  },
+  "rounds": 50,
+  "locale": {
+    "name": "Ann Arbor",
+    "jurisdiction": "Ann Arbor, Michigan",
+    "region": "southeast Michigan",
+    "nearby_area": "Washtenaw County",
+    "resident_label": "Ann Arbor resident",
+    "neighborhoods": [
+      {"name": "West Side", "weight": 0.16},
+      {"name": "Water Hill", "weight": 0.10},
+      {"name": "Northside", "weight": 0.11},
+      {"name": "Kerrytown area", "weight": 0.09},
+      {"name": "Burns Park area", "weight": 0.10},
+      {"name": "Bryant–Pattengill area", "weight": 0.12},
+      {"name": "Georgetown area", "weight": 0.12},
+      {"name": "Pittsfield Village area", "weight": 0.10},
+      {"name": "downtown edge", "weight": 0.10}
+    ]
+  },
+  "timeline": {
+    "calendar_days": 5,
+    "rounds_per_day": 10,
+    "round_duration_hours": 1.2,
+    "day_start_hour": 8,
+    "timezone": "America/New_York",
+    "start_at": "2026-07-31T08:00:00-04:00",
+    "election_at": "2026-08-04T20:00:00-04:00",
+    "days": [
+      {"day": 1, "date": "2026-07-31", "label": "Friday · 5 days to vote"},
+      {"day": 2, "date": "2026-08-01", "label": "Saturday · 4 days to vote"},
+      {"day": 3, "date": "2026-08-02", "label": "Sunday · 3 days to vote"},
+      {"day": 4, "date": "2026-08-03", "label": "Monday · 2 days to vote"},
+      {"day": 5, "date": "2026-08-04", "label": "Election Day"}
+    ]
+  },
+  "activation_probability": 0.32,
+  "network_degree": 14,
+  "network_traits": ["age_band", "student", "home_language"],
+  "post_probability": 0.11,
+  "max_feed_items": 6,
+  "message_lifetime_rounds": 10,
+  "dashboard_feed_limit": 320,
+  "social_diffusion": {
+    "homophily_share": 0.6,
+    "reciprocal_share": 0.76,
+    "edge_strength_min": 0.58,
+    "edge_strength_max": 1.12,
+    "intervention_feed_slots": 2,
+    "broadcast_reach_multiplier": 1.18,
+    "custom_event_default_reach": 0.46,
+    "custom_event_max_reach": 0.82,
+    "network_reach_multiplier": 1.04,
+    "social_proof_weight": 0.18,
+    "political_response_multiplier": 1.7,
+    "generation_feed_decay": 0.97,
+    "repeat_exposure_decay": 0.35,
+    "rule_authored_text": true,
+    "rule_authored_reply_probability": 0.68,
+    "custom_event_authored_reply_probability": 0.86,
+    "custom_event_response_probability": 0.24,
+    "max_generations": 5,
+    "diffusion_report_limit": 400
+  },
+  "routine_life": {
+    "post_probability": 0.045,
+    "reply_probability": 0.05,
+    "activity_event_probability": 0.12,
+    "political_opinion_effect": 0.0
+  },
+  "baseline": {"mean": 0.0, "sd": 0.0},
+  "initial_persona_survey": {
+    "enabled": true,
+    "model": "gpt-5-nano",
+    "fallback_model": "azure-nairr-gpt-5-6-luna",
+    "base_url": "http://messi.eecs.umich.edu:8080/v1",
+    "api_key_env": "LITELLM_API_KEY",
+    "concurrency": 8,
+    "max_attempts": 2,
+    "require_primary_model": true,
+    "max_tokens": 8192,
+    "timeout_seconds": 120,
+    "cache_directory": "runs/initial-persona-survey-cache",
+    "cache_namespace": "ann-arbor-balanced-persona-survey-v2",
+    "turnout_blend": 0.25,
+    "failure_policy": "abort_before_round_zero"
+  },
+  "initial_poll": {
+    "enabled": true,
+    "mode": "benchmark_only",
+    "id": "data-for-progress-ann-arbor-2026-07",
+    "population": "likely Democratic primary voters in Ann Arbor",
+    "field_dates": ["2026-07-17", "2026-07-20"],
+    "sample_size": 330,
+    "margin_of_error": 0.05,
+    "weighting": "likely_voters",
+    "candidate_shares": {
+      "taylor": 0.38,
+      "rabhi": 0.51
+    },
+    "undecided_share": 0.11,
+    "source_refs": [
+      "https://www.dataforprogress.org/blog/2026/7/28/in-ann-arbors-democratic-mayoral-primary-voters-back-challenger-yousef-rabhi-and-public-control-of-their-electricity"
+    ],
+    "warning": "External survey benchmark, not ground truth. The source reports a weighted SMS/web-panel survey of 330 likely Democratic primary voters with a ±5 percentage-point margin of error; subgroup uncertainty is larger. It is used only to measure model disagreement and never changes an agent's opinion, confidence, turnout, or reasoning."
+  },
+  "race": {
+    "title": "Ann Arbor Democratic mayoral primary",
+    "election_date": "2026-08-04",
+    "jurisdiction": "Ann Arbor, Michigan",
+    "axis": {
+      "negative": "rabhi",
+      "positive": "taylor",
+      "undecided_band": [-0.2, 0.2]
+    },
+    "candidates": [
+      {
+        "id": "taylor",
+        "name": "Christopher Taylor",
+        "short_name": "Taylor",
+        "color": "#e2673f",
+        "image": "/assets/taylor/1.jpg"
+      },
+      {
+        "id": "rabhi",
+        "name": "Yousef Rabhi",
+        "short_name": "Rabhi",
+        "color": "#236e78",
+        "image": "/assets/rabhi/1.jpg"
+      }
+    ]
+  },
+  "population_adjustments": [
+    {
+      "id": "adult-audience-only",
+      "when": {"age_band": "under_18"},
+      "factor": 0.0,
+      "basis": "The simulated social-media audience is adults only."
+    },
+    {
+      "id": "summer-undergraduate-presence",
+      "when": {"student_level": "undergraduate"},
+      "factor": 0.01,
+      "basis": "User-specified near-absence of undergraduates during the modeled summer week; nonzero because some summer enrollment and local residence remain."
+    },
+    {
+      "id": "summer-graduate-presence",
+      "when": {"student_level": "graduate_or_professional"},
+      "factor": 0.12,
+      "basis": "Graduate and professional students retain a larger summer presence than undergraduates; this is an explicit scenario assumption, not a measured citywide rate."
+    },
+    {
+      "id": "summer-young-nonstudent-presence",
+      "when": {"age_band": "18_24", "student": "not_enrolled"},
+      "factor": 0.2,
+      "basis": "User-specified older-skewed locale assumption; not a measured citywide summer rate."
+    },
+    {
+      "id": "summer-25-34-nonstudent-presence",
+      "when": {"age_band": "25_34", "student": "not_enrolled"},
+      "factor": 0.45,
+      "basis": "User-specified older-skewed locale assumption; not a measured citywide summer rate."
+    },
+    {
+      "id": "summer-35-44-presence",
+      "when": {"age_band": "35_44"},
+      "factor": 0.7,
+      "basis": "User-specified older-skewed locale assumption; not a measured citywide summer rate."
+    },
+    {
+      "id": "summer-45-54-presence",
+      "when": {"age_band": "45_54"},
+      "factor": 0.9,
+      "basis": "User-specified older-skewed locale assumption; not a measured citywide summer rate."
+    }
+  ],
+  "demographic_audit": {
+    "traits": ["age_band", "student", "student_level", "race", "sex", "hispanic", "nativity", "home_language"],
+    "persona_fidelity_traits": ["age_band", "student", "race"],
+    "cohorts": [
+      {
+        "id": "undergraduates-present",
+        "label": "Undergraduates present",
+        "when": {"student_level": "undergraduate"},
+        "note": "Near-absence is a summer scenario assumption, not a Census estimate."
+      },
+      {
+        "id": "college-students-present",
+        "label": "All college students present",
+        "when": {"student": "college"}
+      },
+      {
+        "id": "age-65-plus",
+        "label": "Age 65+",
+        "when": {"age_band": "65_plus"}
+      },
+      {
+        "id": "age-55-plus",
+        "label": "Age 55+",
+        "when": {"age_band": ["55_64", "65_plus"]}
+      },
+      {
+        "id": "white-residents",
+        "label": "White residents",
+        "when": {"race": "white_alone"}
+      },
+      {
+        "id": "white-age-55-plus",
+        "label": "White residents age 55+",
+        "when": {"race": "white_alone", "age_band": ["55_64", "65_plus"]},
+        "note": "This joint share inherits the composition model's documented independent-margin assumption."
+      }
+    ]
+  },
+  "segment_effects": [],
+  "interest_rules": [],
+  "incumbency": {
+    "enabled": true,
+    "incumbent_candidate": "taylor",
+    "years_in_office": 11.75,
+    "max_opinion_shift": 0.11,
+    "status_quo_affinity_mean": 0.12,
+    "heterogeneity_sd": 0.55,
+    "performance_prior_mean": 0.0,
+    "performance_prior_sd": 0.42,
+    "performance_weight": 0.7,
+    "owner_affinity_delta": 0.06,
+    "residence_affinity_deltas": {
+      "under 2 years": -0.06,
+      "2–5 years": -0.02,
+      "6–15 years": 0.04,
+      "more than 15 years": 0.08
+    },
+    "cost_pressure_affinity_deltas": {
+      "severe": -0.18,
+      "high": -0.1,
+      "manageable": 0.02,
+      "low": 0.05
+    },
+    "base_familiarity": 0.32,
+    "owner_familiarity_delta": 0.08,
+    "residence_familiarity_deltas": {
+      "under 2 years": -0.08,
+      "2–5 years": 0.0,
+      "6–15 years": 0.12,
+      "more than 15 years": 0.24
+    },
+    "civic_tie_familiarity_delta": 0.08,
+    "evidence": [
+      {
+        "claim": "Taylor has served as mayor since November 2014.",
+        "source": "https://www.a2gov.org/city-council/mayor-christopher-taylor/"
+      },
+      {
+        "claim": "Large-sample U.S. mayoral research finds a substantial causal incumbency advantage whose size varies with election context.",
+        "source": "https://www.journals.uchicago.edu/doi/10.1086/694396"
+      },
+      {
+        "claim": "Administrative and panel evidence links homeownership and residential stability to greater local-election participation and attention, not automatic incumbent support.",
+        "source": "https://www.journals.uchicago.edu/doi/10.1086/714932"
+      },
+      {
+        "claim": "An individual-level survey experiment found little direct voter response to an incumbency label, motivating a deliberately small and heterogeneous direct opinion prior.",
+        "source": "https://www.cambridge.org/core/journals/journal-of-experimental-political-science/article/voters-dont-care-much-about-incumbency/ECFE39E003912F8AF65C2AD14A34BD8C"
+      }
+    ],
+    "warning": "Heuristic translation of general research into a synthetic prior. Demographic traits affect familiarity and participation; they do not deterministically imply support for either candidate."
+  },
+  "strategy_library": "ann_arbor_candidate_strategies.json",
+  "strategy_schedule": [
+    {"round": 1, "creative": "rabhi.housing_policy_image", "media_id": "media-rabhi-housing-policy-image-r1"},
+    {"round": 2, "creative": "taylor.services_policy_image", "media_id": "media-taylor-services-policy-image-r2"},
+    {"round": 6, "creative": "taylor.housing_delivery_text"},
+    {"round": 8, "creative": "rabhi.services_policy_text"},
+    {"round": 9, "creative": "rabhi.neighbor_biography_image", "media_id": "media-rabhi-neighbor-biography-image-r6"},
+    {"round": 11, "creative": "taylor.local_roots_fluff_image", "media_id": "media-taylor-local-roots-fluff-image-r7"},
+    {"round": 13, "creative": "rabhi.public_service_record_text"},
+    {"round": 14, "creative": "taylor.roads_record_text"},
+    {"round": 18, "creative": "rabhi.labor_endorsement_image", "media_id": "media-rabhi-labor-endorsement-image-r11"},
+    {"round": 20, "creative": "taylor.whitmer_endorsement_image", "media_id": "media-taylor-whitmer-endorsement-image-r12"},
+    {"round": 20, "creative": "rabhi.cost_of_incumbency_attack_poster", "media_id": "media-rabhi-cost-of-incumbency-attack-poster-r12"},
+    {"round": 21, "creative": "rabhi.working_family_testimonial_text"},
+    {"round": 23, "creative": "taylor.service_delivery_testimonial_text"},
+    {"round": 23, "creative": "taylor.housing_price_tag_attack_poster", "media_id": "media-taylor-housing-price-tag-attack-poster-r14"},
+    {"round": 26, "creative": "rabhi.public_power_meme_image", "media_id": "media-rabhi-public-power-meme-image-r16"},
+    {"round": 30, "creative": "taylor.road_barrel_meme_image", "media_id": "media-taylor-road-barrel-meme-image-r18"},
+    {"round": 31, "creative": "rabhi.luxury_housing_contrast_text"},
+    {"round": 31, "creative": "rabhi.roads_receipt_attack_poster", "media_id": "media-rabhi-roads-receipt-attack-poster-r19"},
+    {"round": 33, "creative": "taylor.housing_delivery_contrast_text"},
+    {"round": 35, "creative": "rabhi.dark_mailer_accountability_image", "media_id": "media-rabhi-dark-mailer-accountability-image-r21"},
+    {"round": 37, "creative": "taylor.platform_specificity_attack_image", "media_id": "media-taylor-platform-specificity-attack-image-r22"},
+    {"round": 38, "creative": "rabhi.public_power_rebuttal_text"},
+    {"round": 38, "creative": "taylor.public_power_risk_attack_poster", "media_id": "media-taylor-public-power-risk-attack-poster-r23"},
+    {"round": 42, "creative": "taylor.seu_rebuttal_text"},
+    {"round": 43, "creative": "rabhi.town_hall_invite_text"},
+    {"round": 45, "creative": "taylor.town_hall_invite_text"},
+    {"round": 47, "creative": "rabhi.town_hall_recap_image", "media_id": "media-rabhi-town-hall-recap-image-r28"},
+    {"round": 49, "creative": "taylor.town_hall_recap_image", "media_id": "media-taylor-town-hall-recap-image-r29"}
+  ],
+  "interventions": [
+    {
+      "id": "neutral-housing-comparison",
+      "round": 9,
+      "source": "synthetic-community-feed",
+      "text": "Which approach would add housing while keeping neighborhoods accessible, connected, and affordable?",
+      "stance": 0.0,
+      "intensity": 0.11,
+      "credibility": 0.62,
+      "reach": 0.46,
+      "content_kind": "neutral_civic_question"
+    },
+    {
+      "id": "neutral-services-comparison",
+      "round": 20,
+      "source": "synthetic-community-feed",
+      "text": "What evidence would show that a city-services and infrastructure plan is delivering reliable results?",
+      "stance": 0.0,
+      "intensity": 0.09,
+      "credibility": 0.64,
+      "reach": 0.34,
+      "content_kind": "neutral_civic_question"
+    },
+    {
+      "id": "neutral-climate-comparison",
+      "round": 37,
+      "source": "synthetic-community-feed",
+      "text": "How should residents compare public-power, utility, transit, and existing city-program approaches to local climate action?",
+      "stance": 0.0,
+      "intensity": 0.09,
+      "credibility": 0.64,
+      "reach": 0.34,
+      "content_kind": "neutral_civic_question"
+    },
+    {
+      "id": "synthetic-election-reminder",
+      "round": 50,
+      "source": "synthetic-civic-feed",
+      "text": "Synthetic civic reminder: compare the candidates' published plans and make your own voting decision.",
+      "stance": 0.0,
+      "intensity": 0.08,
+      "credibility": 0.7,
+      "reach": 0.38,
+      "content_kind": "neutral_civic_reminder"
+    }
+  ],
+  "media": {
+    "lead_rounds": 5,
+    "preflight_concurrency": 3,
+    "preflight_canary": true,
+    "require_preflight_success": true,
+    "persona_tailoring": {
+      "enabled": true,
+      "mode": "audience_fit",
+      "exempt_creative_types": ["event_recap"],
+      "exempt_content_kinds": ["custom_raw_event", "civic_event_response"]
+    },
+    "generator": {
+      "backend": "litellm",
+      "model": "azure-nairr-gpt-image-2",
+      "base_url": "http://messi.eecs.umich.edu:8080/v1",
+      "api_key_env": "LITELLM_API_KEY",
+      "timeout_seconds": 600
+    },
+    "ingest": {
+      "enabled": true,
+      "model": "azure-nairr-gpt-5-6-luna",
+      "base_url": "http://messi.eecs.umich.edu:8080/v1",
+      "api_key_env": "LITELLM_API_KEY",
+      "max_tokens": 8192,
+      "timeout_seconds": 180
+    },
+    "defaults": {
+      "size": "1024x1024",
+      "quality": "medium",
+      "output_format": "png"
+    },
+    "items": []
+  },
+  "operator_events": {
+    "raw_defaults": {
+      "source_kind": "town_feed",
+      "reach": 0.38,
+      "intensity": 0.08,
+      "turnout_attention": 0.0
+    },
+    "candidate_matching": {
+      "enabled": true,
+      "whole_words": true,
+      "case_sensitive": false
+    }
+  },
+  "llm_society": {
+    "model": "azure-nairr-gpt-5-6-luna",
+    "base_url": "http://messi.eecs.umich.edu:8080/v1",
+    "api_key_env": "LITELLM_API_KEY",
+    "delegate_count": 48,
+    "checkpoint_interval_rounds": 5,
+    "checkpoint_start_round": 5,
+    "checkpoint_end_round": 45,
+    "custom_event_followup_rounds": 1,
+    "priority_event_minimum_success_fraction": 0.72,
+    "final_vote_minimum_success_fraction": 0.85,
+    "final_vote_round": 50,
+    "max_calls_per_run": 360,
+    "concurrency": 8,
+    "provider_preflight": {
+      "enabled": true
+    },
+    "routing": {
+      "enabled": true,
+      "low_model": "gpt-5-nano",
+      "fallback_to_high": true,
+      "low_max_tokens": 8192,
+      "low_timeout_seconds": 90,
+      "routine_delegate_fraction": 0.34,
+      "event_followup_delegate_fraction": 0.5,
+      "media_delegate_fraction": 0.5,
+      "priority_event_delegate_fraction": 1.0,
+      "final_vote_delegate_fraction": 1.0,
+      "routine_high_model_fraction": 0.15,
+      "event_followup_high_model_fraction": 0.3,
+      "media_high_model_fraction": 0.35,
+      "priority_event_high_model_fraction": 0.75,
+      "final_vote_high_model_fraction": 1.0,
+      "high_importance_threshold": 0.82,
+      "maximum_high_model_fraction": 0.75,
+      "final_vote_maximum_high_model_fraction": 1.0,
+      "cache_high_importance": false,
+      "response_cache": {
+        "enabled": true,
+        "read": true,
+        "write": true,
+        "directory": "runs/llm-response-cache",
+        "namespace": "ann-arbor-resident-cognition-v1",
+        "max_entries": 5000
+      }
+    },
+    "sentiment_update_weight": 0.075,
+    "sentiment_change_weight": 0.42,
+    "decision_factor_axis_scale": 0.18,
+    "participation_motivation_step": 0.025,
+    "max_delegate_opinion_change": 0.09,
+    "representative_cohort_updates": true,
+    "representative_update_multiplier": 0.75,
+    "representative_max_shift": 0.045,
+    "max_tokens": 8192,
+    "timeout_seconds": 120
+  },
+  "polling": {
+    "opinion_temperature": 0.22,
+    "undecided_ceiling": 0.58,
+    "undecided_band": 0.2,
+    "win_odds_model_error": 0.04,
+    "warning": "Synthetic likely-voter preference and model-conditional odds; not a poll or forecast."
+  },
+  "voting": {
+    "base_turnout_probability": 0.14,
+    "opinion_half_life_days": 1.25,
+    "llm_intent_mode": "evidence",
+    "llm_turnout_intent_weight": 0.22,
+    "age_turnout_adjustments": {
+      "18_24": -0.1,
+      "25_34": -0.06,
+      "35_44": -0.02,
+      "45_54": 0.02,
+      "55_64": 0.06,
+      "65_plus": 0.1
+    },
+    "civic_tie_adjustments": {
+      "votes but rarely attends meetings": 0.0,
+      "neighborhood or condo association": 0.035,
+      "school or parent network": 0.025,
+      "volunteer or mutual-aid group": 0.05,
+      "faith community": 0.025,
+      "frequent civic-meeting participant": 0.075
+    },
+    "activity_turnout_weight": 0.05,
+    "sentiment_conviction_weight": 0.07,
+    "sentiment_movement_weight": 0.035,
+    "exposure_mobilization_weight": 0.025,
+    "near_neutral_penalty": 0.045,
+    "warning": "Heuristic low-participation municipal-primary assumptions. The probability absorbs eligibility, registration, awareness, and ballot participation; it is not an estimate of Ann Arbor turnout."
+  },
+  "evaluation": {
+    "judge_sample_size": 16,
+    "judge_mean_score_threshold": 4.0,
+    "judge_dimension_score_threshold": 3.5,
+    "opening_phrase_warning_share": 0.15,
+    "semantic_template_warning_share": 0.2
+  },
+  "report_traits": ["age_band", "student", "student_level", "race", "home_language"],
+  "min_cohort_agents": 8,
+  "log_exposures": false,
+  "llm_sample_rate": 0.0
+}

@@ -1,0 +1,119 @@
+{
+  "schema": "swarmlab-persona-priors-v1",
+  "as_of": "2026-08-01",
+  "source_refs": [
+    "census-quickfacts",
+    "aa-broadband",
+    "aa-owner-occupied",
+    "aa-median-rent",
+    "aa-median-home-value",
+    "aa-public-library",
+    "aa-farmers-market",
+    "aa-transit"
+  ],
+  "warning": "Demographic and place anchors are source-grounded; lifestyle, schedule, platform, relationship, and response priors are explicitly synthetic modeling assumptions.",
+  "age_ranges": {
+    "18_24": [18, 24],
+    "25_34": [25, 34],
+    "35_44": [35, 44],
+    "45_54": [45, 54],
+    "55_64": [55, 64],
+    "65_plus": [65, 92]
+  },
+  "local_places": [
+    {"id": "aa-public-library", "label": "the Ann Arbor District Library"},
+    {"id": "aa-farmers-market", "label": "the Ann Arbor Farmers Market"},
+    {"id": "aa-transit", "label": "a nearby TheRide stop"},
+    {"id": "neighborhood-park", "label": "a neighborhood park or walking loop"},
+    {"id": "local-cafe", "label": "a neighborhood coffee shop or casual restaurant"},
+    {"id": "senior-recreation", "label": "a recreation, fitness, or senior center"}
+  ],
+  "distributions": {
+    "work_sector": [
+      {"value": "education and research", "weight": 0.24},
+      {"value": "health and care services", "weight": 0.21},
+      {"value": "government or public service", "weight": 0.12},
+      {"value": "professional and technical services", "weight": 0.18},
+      {"value": "retail, food, and hospitality", "weight": 0.11},
+      {"value": "construction, maintenance, or skilled trades", "weight": 0.06},
+      {"value": "retired or unpaid household work", "weight": 0.08}
+    ],
+    "work_schedule": [
+      {"value": "predictable weekday daytime schedule", "weight": 0.45},
+      {"value": "hybrid or flexible knowledge-work schedule", "weight": 0.23},
+      {"value": "variable shifts including evenings or weekends", "weight": 0.14},
+      {"value": "part-time or seasonal schedule", "weight": 0.09},
+      {"value": "retired, caregiving, or volunteer-led schedule", "weight": 0.09}
+    ],
+    "monthly_housing_cost_band": [
+      {"value": "under $1,200", "weight": 0.16},
+      {"value": "$1,200–$1,800", "weight": 0.29},
+      {"value": "$1,800–$2,600", "weight": 0.33},
+      {"value": "$2,600+", "weight": 0.22}
+    ],
+    "broadband_reliability": [
+      {"value": "reliable home broadband", "weight": 0.84},
+      {"value": "usually reliable but expensive", "weight": 0.1},
+      {"value": "intermittent or mobile-first", "weight": 0.06}
+    ],
+    "voting_regularity": [
+      {"value": "nearly every local election", "weight": 0.48},
+      {"value": "most major and some local elections", "weight": 0.31},
+      {"value": "inconsistent local voter", "weight": 0.16},
+      {"value": "rare voter", "weight": 0.05}
+    ]
+  },
+  "conditional_distributions": {
+    "platform_cadence": {
+      "65_plus": [
+        {"value": "one or two longer sessions daily", "weight": 0.39},
+        {"value": "a few sessions weekly", "weight": 0.38},
+        {"value": "rarely checks social feeds", "weight": 0.23}
+      ],
+      "55_64": [
+        {"value": "brief checks several times daily", "weight": 0.28},
+        {"value": "one or two longer sessions daily", "weight": 0.39},
+        {"value": "a few sessions weekly", "weight": 0.25},
+        {"value": "rarely checks social feeds", "weight": 0.08}
+      ]
+    },
+    "mobility_access": {
+      "65_plus": [
+        {"value": "no regular mobility constraint", "weight": 0.49},
+        {"value": "benefits from seating and shorter walks", "weight": 0.27},
+        {"value": "needs reliable step-free access", "weight": 0.14},
+        {"value": "often coordinates rides or assistance", "weight": 0.1}
+      ]
+    },
+    "candidate_familiarity": {
+      "more than 15 years": [
+        {"value": "high", "weight": 0.44},
+        {"value": "moderate", "weight": 0.4},
+        {"value": "low", "weight": 0.14},
+        {"value": "almost none", "weight": 0.02}
+      ]
+    }
+  },
+  "format_affinity_means": {
+    "policy_promotion": 0.58,
+    "community_fluff": 0.51,
+    "endorsement": 0.43,
+    "testimonial": 0.49,
+    "meme": 0.4,
+    "policy_contrast": 0.53,
+    "record_critique": 0.45,
+    "attack": 0.29,
+    "attack_poster": 0.26,
+    "rebuttal": 0.44,
+    "event_notice": 0.48,
+    "event_recap": 0.54
+  },
+  "behavior_ranges": {
+    "verification_tendency": [0.24, 0.9],
+    "attack_skepticism": [0.3, 0.94],
+    "share_threshold": [0.31, 0.87],
+    "social_influence": [0.2, 0.79],
+    "disagreement_tolerance": [0.28, 0.9],
+    "event_attendance_multiplier": [0.58, 1.55]
+  }
+}

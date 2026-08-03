@@ -1,0 +1,563 @@
+{
+  "schema": "swarmlab-candidate-strategies-v2",
+  "source": {
+    "kind": "user_supplied_campaign_material",
+    "received_at": "2026-07-31",
+    "verification": "Every creative preserves configured fact, quote, endorsement, and allegation provenance from the separate grounding snapshot."
+  },
+  "candidates": {
+    "rabhi": {
+      "name": "Yousef Rabhi",
+      "slogan": "Power to the People",
+      "biography": "User-supplied biography: Ann Arbor-raised public official with service on the Washtenaw County Board of Commissioners and in the Michigan House.",
+      "packages": [
+        {
+          "id": "affordability_public_housing",
+          "headline": "Housing as public infrastructure",
+          "frame": "Affordability through permanently affordable, publicly and community-owned housing rather than luxury-led development.",
+          "ideas": [
+            {"id": "housing_human_right", "text": "Treat safe, stable housing as a human right and essential public infrastructure.", "topics": ["housing", "affordability", "homelessness"]},
+            {"id": "permanent_affordability", "text": "Use revenue bonding and public land for permanently affordable housing without raising taxes.", "topics": ["housing", "public finance", "taxes"]},
+            {"id": "public_community_ownership", "text": "Expand the Housing Commission, community land trusts, cooperatives, and social housing.", "topics": ["housing", "cooperatives", "public ownership"]},
+            {"id": "tenant_protection", "text": "Create an anti-displacement unit, tenant advocate, Tenant’s Bill of Rights, and community-benefits rules.", "topics": ["renters", "displacement", "tenant rights"]}
+          ],
+          "feed_variants": [
+            "Rabhi campaign argument: make permanently affordable public and community-owned housing a core city responsibility.",
+            "Power to the People housing plan: revenue bonding, public land, land trusts, cooperatives, and stronger tenant protections.",
+            "Rabhi campaign claim: Ann Arbor cannot rely on luxury development alone to solve displacement and housing instability."
+          ],
+          "media_prompt": "Teal-and-cream policy card promoting permanently affordable public and community-owned housing, with welcoming homes, a community land trust, and neighbors participating in planning.",
+          "stance": -0.62,
+          "intensity": 0.2,
+          "reach": 0.48
+        },
+        {
+          "id": "public_services_infrastructure",
+          "headline": "Public services that lower everyday costs",
+          "frame": "Invest in basic infrastructure, reduce consultant overhead, expand direct public services, and publish measurable project progress.",
+          "ideas": [
+            {"id": "fix_basics", "text": "Repair roads, bridges, sidewalks, water mains, sewers, and stormwater systems.", "topics": ["roads", "water", "infrastructure"]},
+            {"id": "public_delivery", "text": "Bring more work in-house and reduce expensive consultant and administrative overhead.", "topics": ["services", "public workers", "consultants"]},
+            {"id": "project_accountability", "text": "Publish progress tracking and measurable outcomes for major infrastructure projects.", "topics": ["accountability", "infrastructure", "transparency"]},
+            {"id": "safe_mobility", "text": "Expand safe walking, bicycling, transit, lighting, and Vision Zero implementation.", "topics": ["transit", "pedestrian safety", "bicycling"]}
+          ],
+          "feed_variants": [
+            "Rabhi campaign plan: fix roads, water, sewer, and stormwater while expanding accountable in-house public services.",
+            "Power to the People services frame: high local costs should produce reliable infrastructure and transparent project delivery.",
+            "Rabhi campaign argument: reduce consultant dependence and let public workers deliver more city services directly."
+          ],
+          "media_prompt": "Teal, cream, and slate policy card promoting reliable public infrastructure, with smooth roads, modern water mains, safe sidewalks, frequent buses, and a clear progress dashboard.",
+          "stance": -0.54,
+          "intensity": 0.18,
+          "reach": 0.46
+        },
+        {
+          "id": "public_resources_power",
+          "headline": "Protect public resources and build public power",
+          "frame": "Keep public land and services public, hold utilities accountable, and pursue municipally owned energy.",
+          "ideas": [
+            {"id": "protect_public_land", "text": "Keep public land and parks in public hands and use them for public purposes.", "topics": ["parks", "public land", "public ownership"]},
+            {"id": "oppose_privatization", "text": "Oppose privatization and ensure public work is performed by accountable public workers.", "topics": ["services", "public workers", "privatization"]},
+            {"id": "municipal_power", "text": "Pursue municipally owned renewable power to improve reliability, accountability, and affordability.", "topics": ["energy", "climate", "utilities"]}
+          ],
+          "feed_variants": [
+            "Rabhi campaign argument: public land, public money, and public work should remain dedicated to public purposes.",
+            "Power to the People energy frame: hold DTE accountable and explore municipally owned renewable power.",
+            "Rabhi campaign plan: stop privatization and reinvest utility and service capacity in the community."
+          ],
+          "media_prompt": "Teal-and-cream policy card promoting community-owned public power, with solar panels, a reliable municipal grid, protected parkland, and shared ownership imagery.",
+          "stance": -0.58,
+          "intensity": 0.19,
+          "reach": 0.45
+        },
+        {
+          "id": "labor_public_workers",
+          "headline": "A model union town",
+          "frame": "Give organized labor a formal role, enforce responsible contracting and living wages, and rebuild in-house public capacity.",
+          "ideas": [
+            {"id": "labor_council", "text": "Create a Labor Advisory Council with an ongoing role in city decision-making.", "topics": ["labor", "unions", "governance"]},
+            {"id": "responsible_contracting", "text": "Use responsible contractor standards and safeguards against wage theft and worker misclassification.", "topics": ["contracting", "wages", "labor standards"]},
+            {"id": "living_wages", "text": "Strengthen living-wage standards and index them to inflation for city employees and contractors.", "topics": ["wages", "inflation", "city workers"]},
+            {"id": "insource_services", "text": "Bring services in-house with union protections, fair benefits, and public accountability.", "topics": ["public workers", "unions", "services"]}
+          ],
+          "feed_variants": [
+            "Rabhi campaign labor plan: make Ann Arbor a model union town with a formal Labor Advisory Council.",
+            "Power to the People jobs frame: public contracts should support skilled work, fair compensation, and strong labor standards.",
+            "Rabhi campaign argument: rebuild city capacity with in-house union workers instead of outsourcing core services."
+          ],
+          "media_prompt": "Teal-and-cream policy card celebrating skilled public workers, with tools, a collaborative bargaining table, strong city infrastructure, and dignified public service.",
+          "stance": -0.56,
+          "intensity": 0.17,
+          "reach": 0.42
+        },
+        {
+          "id": "climate_transit_nature",
+          "headline": "Public climate action and transportation choice",
+          "frame": "Use public power, reliable transit, safe nonmotorized travel, and natural-area protection to cut emissions and improve daily life.",
+          "ideas": [
+            {"id": "renewable_public_power", "text": "Use public energy ownership to accelerate renewable power and reinvest locally.", "topics": ["renewable energy", "public power", "climate"]},
+            {"id": "transportation_choices", "text": "Make transit faster and more reliable while expanding safe walking, bicycling, and trails.", "topics": ["transit", "walking", "bicycling"]},
+            {"id": "green_infrastructure", "text": "Protect trees, wetlands, prairies, parks, and native habitat as climate infrastructure.", "topics": ["trees", "parks", "climate resilience"]},
+            {"id": "climate_accountability", "text": "Review budgets and major projects through a climate lens with public progress measures.", "topics": ["climate", "budgets", "accountability"]}
+          ],
+          "feed_variants": [
+            "Rabhi campaign climate plan: connect public power, reliable transit, green infrastructure, and measurable accountability.",
+            "Power to the People mobility frame: reduce car dependence by making transit, walking, and bicycling safer and easier.",
+            "Rabhi campaign argument: trees, wetlands, parks, and native habitat are essential public climate infrastructure."
+          ],
+          "media_prompt": "Teal, green, and cream policy card promoting clean transportation and climate resilience, with a bus, bicycle path, mature trees, wetlands, solar energy, and visible public progress.",
+          "stance": -0.5,
+          "intensity": 0.16,
+          "reach": 0.43
+        },
+        {
+          "id": "participatory_responsive_government",
+          "headline": "Put residents at the center of decisions",
+          "frame": "Replace performative engagement with consequential participation, transparent follow-through, and neighborhood-scale growth choices.",
+          "ideas": [
+            {"id": "consequential_engagement", "text": "Give residents meaningful influence before outcomes are decided.", "topics": ["public engagement", "democracy", "accountability"]},
+            {"id": "democratize_density", "text": "Enable accessory dwellings, duplexes, and triplexes while giving neighborhoods a real role in shaping growth.", "topics": ["housing", "density", "neighborhoods"]},
+            {"id": "transparent_followthrough", "text": "Use public reporting and clear accountability so commitments lead to measurable delivery.", "topics": ["transparency", "delivery", "governance"]}
+          ],
+          "feed_variants": [
+            "Rabhi campaign democracy frame: residents should shape decisions before the outcome is settled.",
+            "Power to the People growth plan: pair neighborhood-scale housing with meaningful community participation.",
+            "Rabhi campaign argument: public progress tracking should connect promises to measurable delivery."
+          ],
+          "media_prompt": "Teal-and-cream policy card promoting neighborhood participation, with a welcoming community meeting, public planning map, duplex and accessory-home silhouettes, and a transparent progress tracker.",
+          "stance": -0.48,
+          "intensity": 0.15,
+          "reach": 0.4
+        },
+        {
+          "id": "rights_and_federal_overreach",
+          "headline": "Local protection against federal overreach",
+          "frame": "Use local government boldly to protect residents and civil rights rather than adopting half-measures.",
+          "ideas": [
+            {"id": "protect_residents", "text": "Use city policy and legal authority to protect residents from harmful federal overreach.", "topics": ["civil rights", "federal policy", "local government"]},
+            {"id": "ice_free_policy", "text": "Maintain strong noncooperation policies concerning federal immigration enforcement.", "topics": ["immigration", "civil rights", "public safety"]},
+            {"id": "public_resistance", "text": "Pair public advocacy with enforceable local protections and transparent implementation.", "topics": ["advocacy", "accountability", "rights"]}
+          ],
+          "feed_variants": [
+            "Rabhi campaign rights frame: local government should take enforceable action to protect residents from federal overreach.",
+            "Power to the People argument: pair public advocacy with strong local civil-rights protections.",
+            "Rabhi campaign claim: Ann Arbor should maintain firm noncooperation with federal immigration enforcement."
+          ],
+          "media_prompt": "Teal, cream, and deep-blue policy card promoting strong local protections, with a welcoming civic building, connected neighbors, and a shield formed from public-policy documents.",
+          "stance": -0.52,
+          "intensity": 0.18,
+          "reach": 0.44
+        }
+      ],
+      "creatives": [
+        {
+          "id": "housing_policy_image",
+          "package": "affordability_public_housing",
+          "creative_type": "policy_promotion",
+          "channel": "image",
+          "headline": "Homes that stay affordable",
+          "feed_variants": ["SIMULATED — Rabhi's housing message treats permanently affordable public and community-owned homes as essential local infrastructure."],
+          "media_prompt": "Teal-and-cream community housing illustration with modest apartments, a cooperative courtyard, older adults, working families, and neighbors reviewing a public plan. Avoid invented numbers and large blocks of text.",
+          "claim_refs": ["rabhi-public-housing-plan"]
+        },
+        {
+          "id": "services_policy_text",
+          "package": "public_services_infrastructure",
+          "creative_type": "policy_promotion",
+          "channel": "text",
+          "headline": "Public services for daily life",
+          "feed_variants": ["SIMULATED — Rabhi's services pitch links road, water, sewer, sidewalk, and transit work to reducing consultant dependence and publishing project progress."],
+          "claim_refs": ["rabhi-public-services-plan"]
+        },
+        {
+          "id": "neighbor_biography_image",
+          "package": "participatory_responsive_government",
+          "creative_type": "community_fluff",
+          "channel": "image",
+          "headline": "A neighbor shaped by Ann Arbor",
+          "feed_variants": ["SIMULATED — A warm biographical post presents Rabhi as an Ann Arbor-raised neighbor whose public service began locally."],
+          "media_prompt": "Warm candid community portrait based on the supplied reference, walking through a leafy Michigan neighborhood, greeting residents near a library and small local shops. Natural editorial photography, no rally imagery.",
+          "reference_image": "rabhi/2.jpg",
+          "claim_refs": ["rabhi-public-service-biography"]
+        },
+        {
+          "id": "public_service_record_text",
+          "package": "rights_and_federal_overreach",
+          "creative_type": "record_accomplishment",
+          "channel": "text",
+          "headline": "Sixteen years of public service",
+          "feed_variants": ["SIMULATED — Rabhi's biography emphasizes sixteen years across county and state office, including House Democratic leadership."],
+          "claim_refs": ["rabhi-public-service-biography"]
+        },
+        {
+          "id": "labor_endorsement_image",
+          "package": "labor_public_workers",
+          "creative_type": "endorsement",
+          "channel": "image",
+          "headline": "Labor support for public workers",
+          "feed_variants": ["SIMULATED — An endorsement card highlights labor organizations listed by Rabhi's campaign while keeping the endorsements attributed to that campaign."],
+          "media_prompt": "Respectful labor-themed endorsement card based on the supplied candidate reference, with public workers, building trades, nurses, and service workers in a bright civic setting. Use abstract badges rather than real union logos.",
+          "reference_image": "rabhi/3.jpg",
+          "endorsement_refs": ["rabhi-labor-endorsements"]
+        },
+        {
+          "id": "working_family_testimonial_text",
+          "package": "affordability_public_housing",
+          "creative_type": "testimonial",
+          "channel": "text",
+          "headline": "Composite resident affordability voice",
+          "feed_variants": ["SIMULATED COMPOSITE — A renter caring for an older parent likes the promise of permanently affordable homes, but still wants details on timing, cost, and eligibility."],
+          "claim_refs": ["rabhi-public-housing-plan"]
+        },
+        {
+          "id": "public_power_meme_image",
+          "package": "public_resources_power",
+          "creative_type": "meme",
+          "channel": "image",
+          "headline": "When the lights stay on and the bill makes sense",
+          "feed_variants": ["SIMULATED — A light public-power meme contrasts a calm neighborhood block with the familiar frustration of an outage update."],
+          "media_prompt": "Good-natured split-panel local utility meme: one side a neighbor refreshing an outage page by flashlight, the other a bright resilient block with rooftop solar and batteries. Clean illustrated humor, no company logos, no invented statistics.",
+          "claim_refs": ["rabhi-public-power-plan"],
+          "fact_refs": ["aa-a2zero-2030"]
+        },
+        {
+          "id": "luxury_housing_contrast_text",
+          "package": "affordability_public_housing",
+          "creative_type": "policy_contrast",
+          "channel": "text",
+          "headline": "Public affordability versus luxury-led growth",
+          "feed_variants": ["SIMULATED — Rabhi argues that luxury development alone will not prevent displacement and contrasts that approach with public housing, land trusts, and cooperatives."],
+          "claim_refs": ["rabhi-public-housing-plan", "taylor-affordable-housing-claim"],
+          "fact_refs": ["aa-median-rent", "aa-median-home-value"]
+        },
+        {
+          "id": "dark_mailer_accountability_image",
+          "package": "participatory_responsive_government",
+          "creative_type": "record_critique",
+          "channel": "image",
+          "headline": "Who paid for the mailer?",
+          "feed_variants": ["SIMULATED — Rabhi questioned the timing of a dark-money mailer attacking him; Taylor denied that it was linked to his campaign. The connection remains an allegation, not an established fact."],
+          "media_prompt": "Restrained editorial accountability illustration showing an unlabeled political-style mail envelope, a magnifying glass, a disclosure form, and a question mark. Do not depict guilt, secret payments, donor names, or a proven connection.",
+          "claim_refs": ["rabhi-dark-mailer-implication", "taylor-dark-mailer-denial"],
+          "event_refs": ["lwv-june24-forum"]
+        },
+        {
+          "id": "cost_of_incumbency_attack_poster",
+          "package": "affordability_public_housing",
+          "creative_type": "attack_poster",
+          "channel": "image",
+          "headline": "A decade in charge. Is this affordable?",
+          "feed_variants": ["SIMULATED ATTACK POSITION — After more than a decade of Taylor incumbency, Rabhi's poster juxtaposes Census rent and home-value figures with Taylor's housing-delivery claim and asks whether the incumbent approach is affordable enough. The figures and claims are sourced; the judgment is campaign argument."],
+          "media_prompt": "High-contrast issue-accountability poster with a long calendar, a rent receipt, a modest home silhouette, and a bold affordability question. Serious editorial composition, no candidate face, no personal insult, and no invented figures.",
+          "fact_refs": ["taylor-incumbency-since-2014", "aa-median-rent", "aa-median-home-value"],
+          "claim_refs": ["taylor-affordable-housing-claim"]
+        },
+        {
+          "id": "roads_receipt_attack_poster",
+          "package": "public_services_infrastructure",
+          "creative_type": "attack_poster",
+          "channel": "image",
+          "headline": "What did the road money deliver on your block?",
+          "feed_variants": ["SIMULATED ATTACK POSITION — Rabhi's poster puts Taylor's $220 million road-spending claim beside a demand for street-by-street progress tracking and asks residents to judge delivery. The spending figure is a campaign claim; effectiveness is left as a question."],
+          "media_prompt": "High-contrast local-infrastructure accountability poster with a road-work ledger, neighborhood map, resurfacing checklist, and one prominent delivery question. No candidate face, accusation of wrongdoing, invented result, or official seal.",
+          "claim_refs": ["taylor-road-investment-claim", "rabhi-public-services-plan"]
+        },
+        {
+          "id": "public_power_rebuttal_text",
+          "package": "public_resources_power",
+          "creative_type": "rebuttal",
+          "channel": "text",
+          "headline": "Public power response",
+          "feed_variants": ["SIMULATED — Rabhi's rebuttal says a municipal-power pathway and the existing sustainable-energy utility answer different questions and should be evaluated with transparent costs and reliability data."],
+          "claim_refs": ["rabhi-public-power-plan", "taylor-seu-claim"]
+        },
+        {
+          "id": "town_hall_invite_text",
+          "package": "participatory_responsive_government",
+          "creative_type": "event_invite",
+          "channel": "text",
+          "headline": "Ask Rabhi directly",
+          "feed_variants": ["SIMULATED EVENT — A neighborhood town hall invites questions about housing, public services, utilities, and how residents would participate in decisions."],
+          "place_refs": ["aa-public-library"]
+        },
+        {
+          "id": "town_hall_recap_image",
+          "package": "participatory_responsive_government",
+          "creative_type": "event_recap",
+          "channel": "image",
+          "headline": "Questions from the neighborhood",
+          "feed_variants": ["SIMULATED EVENT — A town-hall recap emphasizes resident questions on affordability, utilities, roads, and public accountability."],
+          "media_prompt": "Candid civic town-hall recap based on the supplied candidate reference, seated neighbors of varied ages asking practical questions in a modest community room. Calm listening, note-taking, no cheering crowd or campaign signage.",
+          "reference_image": "rabhi/2.jpg",
+          "place_refs": ["aa-public-library"]
+        }
+      ]
+    },
+    "taylor": {
+      "name": "Christopher Taylor",
+      "slogan": "Delivering for Ann Arbor",
+      "biography": "User-supplied biography: longtime Ann Arbor resident, University of Michigan alumnus, attorney, cooperative-housing leader, parent, and incumbent mayor.",
+      "endorsements_claimed": ["Governor Gretchen Whitmer", "Senator Elissa Slotkin"],
+      "packages": [
+        {
+          "id": "excellent_city_services",
+          "headline": "Reliable services and balanced delivery",
+          "frame": "Build trust through dependable police, fire, roads, water, sewer, waste, and stormwater services while maintaining a balanced budget.",
+          "ideas": [
+            {"id": "core_services", "text": "Deliver dependable police, fire, road, water, sewer, solid-waste, and stormwater services.", "topics": ["services", "public safety", "infrastructure"]},
+            {"id": "clean_water_emergency", "text": "Make clean water and reliable emergency response basic tests of local government.", "topics": ["water", "emergency response", "trust"]},
+            {"id": "balanced_budget", "text": "Improve everyday services while continuing to deliver a balanced city budget.", "topics": ["budgets", "services", "management"]}
+          ],
+          "feed_variants": [
+            "Taylor campaign argument: dependable everyday services and balanced budgets are the foundation of trust in city government.",
+            "Delivering for Ann Arbor services frame: clean water, emergency response, roads, waste, and stormwater should work reliably.",
+            "Taylor campaign message: continue improving core operations while maintaining responsible city finances."
+          ],
+          "media_prompt": "Coral, navy, and cream policy card promoting excellent city services, with clean water, fast fire response, smooth roads, reliable waste collection, and modern stormwater systems.",
+          "stance": 0.56,
+          "intensity": 0.18,
+          "reach": 0.46
+        },
+        {
+          "id": "affordability_housing_delivery",
+          "headline": "Build and protect affordable housing",
+          "frame": "Continue affordable-housing construction, preserve permanent affordability, protect renters, and build on the city housing millage.",
+          "ideas": [
+            {"id": "affordable_pipeline", "text": "Campaign claim: more than 1,200 permanent affordable homes are built or in the pipeline.", "topics": ["housing", "affordability", "delivery"]},
+            {"id": "renter_protections", "text": "Protect renters through junk-fee limits, cost transparency, and a right to renew.", "topics": ["renters", "fees", "tenant rights"]},
+            {"id": "housing_millage", "text": "Use the voter-approved affordable-housing millage to support long-term housing investment.", "topics": ["housing", "public finance", "affordability"]}
+          ],
+          "feed_variants": [
+            "Taylor campaign affordability frame: keep building permanent affordable housing while strengthening renter protections.",
+            "Delivering for Ann Arbor housing message: use the housing millage, cost transparency, and right-to-renew protections together.",
+            "Taylor campaign claim: more than 1,200 affordable homes are complete or moving through the development pipeline."
+          ],
+          "media_prompt": "Coral, navy, and cream policy card promoting affordable-housing delivery, with completed homes, active construction, renter protections, and a clear long-term investment timeline.",
+          "stance": 0.58,
+          "intensity": 0.19,
+          "reach": 0.47
+        },
+        {
+          "id": "roads_infrastructure_investment",
+          "headline": "Accelerate road repair and street safety",
+          "frame": "Point to recent road investment, use additional state support, and accelerate resurfacing and quick-build safety work.",
+          "ideas": [
+            {"id": "road_investment", "text": "Campaign claim: the city invested $220 million in roads over four years.", "topics": ["roads", "investment", "infrastructure"]},
+            {"id": "state_partnership", "text": "Campaign claim: an additional $4.5 million in state-supported funding is proposed for road and street improvements.", "topics": ["roads", "state funding", "budgets"]},
+            {"id": "quick_build_safety", "text": "Use resurfacing and quick-build projects to respond faster to street-safety concerns.", "topics": ["street safety", "roads", "delivery"]}
+          ],
+          "feed_variants": [
+            "Taylor campaign roads frame: build on recent investment and accelerate resurfacing and quick-build safety projects.",
+            "Delivering for Ann Arbor infrastructure message: combine city work with state partnership to repair streets faster.",
+            "Taylor campaign claim: recent road investment is beginning to show results and the next budget adds more repair capacity."
+          ],
+          "media_prompt": "Coral, navy, and cream policy card promoting road repair and street safety, with fresh pavement, a visible crosswalk, an organized construction schedule, and quick-build safety improvements.",
+          "stance": 0.54,
+          "intensity": 0.17,
+          "reach": 0.45
+        },
+        {
+          "id": "climate_a2zero_seu",
+          "headline": "Scale A2Zero and local clean energy",
+          "frame": "Build on expanded climate investment, curbside programs, resident rebates, and the Sustainable Energy Utility.",
+          "ideas": [
+            {"id": "climate_capacity", "text": "Campaign claim: annual climate-action funding grew from $200,000 to $11 million and supports a dedicated sustainability office.", "topics": ["climate", "budgets", "city capacity"]},
+            {"id": "resident_programs", "text": "Continue curbside recycling, year-round composting, and direct resident clean-energy rebates.", "topics": ["recycling", "composting", "rebates"]},
+            {"id": "sustainable_energy_utility", "text": "Expand the Sustainable Energy Utility to provide local renewable energy, solar panels, and batteries.", "topics": ["energy", "solar", "reliability"]}
+          ],
+          "feed_variants": [
+            "Taylor campaign climate frame: scale the A2Zero program, resident rebates, curbside services, and the Sustainable Energy Utility.",
+            "Delivering for Ann Arbor energy message: turn climate millage funding into solar, batteries, composting, and recycling services.",
+            "Taylor campaign argument: expand local clean-energy capacity through the city’s Sustainable Energy Utility."
+          ],
+          "media_prompt": "Coral, navy, green, and cream policy card promoting local clean energy, with curbside recycling, compost, solar panels, batteries, and a connected sustainable-energy network.",
+          "stance": 0.55,
+          "intensity": 0.18,
+          "reach": 0.46
+        },
+        {
+          "id": "equity_inclusion_rights",
+          "headline": "Protect rights and expand inclusion",
+          "frame": "Use local policy to protect vulnerable residents, resist harmful federal action, and make public services more inclusive.",
+          "ideas": [
+            {"id": "ice_noncooperation", "text": "Maintain city noncooperation with federal immigration enforcement.", "topics": ["immigration", "civil rights", "local government"]},
+            {"id": "inclusive_services", "text": "Design public services so residents can participate with dignity and equal access.", "topics": ["inclusion", "public services", "access"]},
+            {"id": "menstrual_products", "text": "Continue providing free menstrual products in public restrooms as an inclusive public service.", "topics": ["public health", "inclusion", "services"]}
+          ],
+          "feed_variants": [
+            "Taylor campaign inclusion frame: protect vulnerable residents and make public services accessible and dignified.",
+            "Delivering for Ann Arbor rights message: continue local resistance to harmful federal immigration action.",
+            "Taylor campaign argument: practical inclusive services can make clear that every resident belongs."
+          ],
+          "media_prompt": "Coral, navy, and cream policy card with a restrained rainbow accent, promoting accessible civic buildings, welcoming public services, dignity, and inclusion.",
+          "stance": 0.5,
+          "intensity": 0.16,
+          "reach": 0.42
+        },
+        {
+          "id": "experience_endorsed_delivery",
+          "headline": "Experience and continuity of delivery",
+          "frame": "Present the incumbent’s local roots, cooperative-housing and legal background, family ties, governing experience, and claimed statewide endorsements as evidence of trusted continuity.",
+          "ideas": [
+            {"id": "local_roots", "text": "Emphasize decades of local residence, family ties, and University of Michigan education.", "topics": ["biography", "community", "experience"]},
+            {"id": "cooperative_leadership", "text": "Connect cooperative-housing leadership and legal experience to local governance.", "topics": ["cooperatives", "leadership", "law"]},
+            {"id": "continuity", "text": "Argue that continued incumbency offers proven delivery during a period of federal and economic uncertainty.", "topics": ["experience", "continuity", "delivery"]},
+            {"id": "claimed_endorsements", "text": "Campaign material claims endorsements from Governor Gretchen Whitmer and Senator Elissa Slotkin.", "topics": ["endorsements", "state leadership", "trust"]}
+          ],
+          "feed_variants": [
+            "Taylor campaign leadership frame: local roots and governing experience support continuity and proven delivery.",
+            "Delivering for Ann Arbor biography message: cooperative-housing leadership, legal experience, and decades in the city inform the incumbent’s approach.",
+            "Taylor campaign material highlights claimed endorsements from statewide Democratic leaders as a signal of governing trust."
+          ],
+          "media_prompt": "Coral, navy, and cream policy card promoting experienced local leadership and reliable delivery, with an Ann Arbor timeline, cooperative housing, a family home, legal service, and civic-service motifs.",
+          "stance": 0.48,
+          "intensity": 0.15,
+          "reach": 0.41
+        }
+      ],
+      "creatives": [
+        {
+          "id": "services_policy_image",
+          "package": "excellent_city_services",
+          "creative_type": "policy_promotion",
+          "channel": "image",
+          "headline": "Reliable services, every day",
+          "feed_variants": ["SIMULATED — Taylor's services message centers clean water, emergency response, roads, waste, stormwater, and a balanced budget."],
+          "media_prompt": "Coral, navy, and cream local-services illustration with a water crew, fire response, a resurfaced street, curbside collection, and rain garden infrastructure. Practical, calm, no invented statistics.",
+          "claim_refs": ["taylor-city-services-claim"]
+        },
+        {
+          "id": "housing_delivery_text",
+          "package": "affordability_housing_delivery",
+          "creative_type": "policy_promotion",
+          "channel": "text",
+          "headline": "Affordable homes delivered and in the pipeline",
+          "feed_variants": ["SIMULATED — Taylor's housing message points to permanent affordable units built or in development, renter protections, and the voter-approved millage."],
+          "claim_refs": ["taylor-affordable-housing-claim"],
+          "fact_refs": ["aa-affordable-housing-goal"]
+        },
+        {
+          "id": "local_roots_fluff_image",
+          "package": "experience_endorsed_delivery",
+          "creative_type": "community_fluff",
+          "channel": "image",
+          "headline": "A long Ann Arbor chapter",
+          "feed_variants": ["SIMULATED — A warm biography post connects Taylor's university, cooperative-housing, family, and neighborhood history to his public-service identity."],
+          "media_prompt": "Warm editorial community portrait based on the supplied reference, walking dogs on a leafy neighborhood block with bicycles, porches, and a subtle university-town atmosphere. Candid and unposed, no rally imagery.",
+          "reference_image": "taylor/2.jpg",
+          "claim_refs": ["taylor-public-service-biography"]
+        },
+        {
+          "id": "roads_record_text",
+          "package": "roads_infrastructure_investment",
+          "creative_type": "record_accomplishment",
+          "channel": "text",
+          "headline": "Road and street investment record",
+          "feed_variants": ["SIMULATED — Taylor's campaign claims $220 million in road work over four years and highlights additional state-supported repairs and safety projects."],
+          "claim_refs": ["taylor-road-investment-claim"]
+        },
+        {
+          "id": "whitmer_endorsement_image",
+          "package": "experience_endorsed_delivery",
+          "creative_type": "endorsement",
+          "channel": "image",
+          "headline": "Whitmer endorses Taylor",
+          "feed_variants": ["SIMULATED — An endorsement card accurately attributes Governor Gretchen Whitmer's published support for Taylor to Taylor's campaign site."],
+          "media_prompt": "Polished public-service endorsement card based on the supplied candidate reference, with a confident civic portrait, Michigan-inspired color accents, and abstract approval marks. Do not generate another public figure's face, seal, signature, or quotation text.",
+          "reference_image": "taylor/3.jpg",
+          "endorsement_refs": ["taylor-whitmer-endorsement"]
+        },
+        {
+          "id": "service_delivery_testimonial_text",
+          "package": "excellent_city_services",
+          "creative_type": "testimonial",
+          "channel": "text",
+          "headline": "Composite resident services voice",
+          "feed_variants": ["SIMULATED COMPOSITE — A longtime homeowner values continuity and recent road work but still wants faster water-main, sidewalk, and construction updates."],
+          "claim_refs": ["taylor-city-services-claim", "taylor-road-investment-claim"]
+        },
+        {
+          "id": "road_barrel_meme_image",
+          "package": "roads_infrastructure_investment",
+          "creative_type": "meme",
+          "channel": "image",
+          "headline": "The orange-barrel season finale",
+          "feed_variants": ["SIMULATED — A benign road-work meme jokes that construction season is inconvenient precisely because residents expect the finished street to improve."],
+          "media_prompt": "Good-natured Michigan road-work meme based on the supplied candidate reference: orange construction barrels portrayed like a season-finale cast, with a freshly resurfaced neighborhood street beyond. Light humor, no invented numbers or official logos.",
+          "claim_refs": ["taylor-road-investment-claim"]
+        },
+        {
+          "id": "housing_delivery_contrast_text",
+          "package": "affordability_housing_delivery",
+          "creative_type": "policy_contrast",
+          "channel": "text",
+          "headline": "Build now versus redesign the model",
+          "feed_variants": ["SIMULATED — Taylor contrasts his mix of affordable development, renter rules, and millage funding with Rabhi's stronger emphasis on public and community ownership."],
+          "claim_refs": ["taylor-affordable-housing-claim", "rabhi-public-housing-plan"]
+        },
+        {
+          "id": "platform_specificity_attack_image",
+          "package": "experience_endorsed_delivery",
+          "creative_type": "attack",
+          "channel": "image",
+          "headline": "Plans need implementation details",
+          "feed_variants": ["SIMULATED — Taylor attacked the specificity of Rabhi's platform during the June forum. This is Taylor's attributed criticism, not a neutral finding."],
+          "media_prompt": "Forceful but restrained policy-accountability illustration based on the supplied candidate reference: two public plan binders, one filled with timelines and checklists and one awaiting details. Do not depict the opponent, personal insults, fabricated documents, or quotation text.",
+          "quote_refs": ["taylor-platform-critique-quote"],
+          "event_refs": ["lwv-june24-forum"]
+        },
+        {
+          "id": "housing_price_tag_attack_poster",
+          "package": "affordability_housing_delivery",
+          "creative_type": "attack_poster",
+          "channel": "image",
+          "headline": "Big promises need a price tag and timeline",
+          "feed_variants": ["SIMULATED ATTACK POSITION — Taylor's poster presses Rabhi's public-housing proposal for financing, timing, eligibility, and delivery milestones. Rabhi's proposal is sourced; the demand for more detail is Taylor's campaign argument."],
+          "media_prompt": "High-contrast policy-accountability poster with a conceptual housing blueprint, blank budget rows, a calendar, and milestone checkboxes. Focus on implementation questions, with no candidate face, fabricated price, or claim that the proposal has failed.",
+          "claim_refs": ["rabhi-public-housing-plan"],
+          "quote_refs": ["taylor-platform-critique-quote"]
+        },
+        {
+          "id": "public_power_risk_attack_poster",
+          "package": "climate_a2zero_seu",
+          "creative_type": "attack_poster",
+          "channel": "image",
+          "headline": "Before flipping the switch, show the plan",
+          "feed_variants": ["SIMULATED ATTACK POSITION — Taylor's poster contrasts his incremental Sustainable Energy Utility claim with Rabhi's municipal-power proposal and demands a cost, timeline, governance, and reliability plan before a larger transition. Both policy positions remain campaign claims."],
+          "media_prompt": "High-contrast energy-policy accountability poster with a utility switch, reliability checklist, timeline, governance diagram, and cost worksheet. Frame it as a request for implementation detail; no outage claim, fear imagery, company logo, or invented number.",
+          "claim_refs": ["rabhi-public-power-plan", "taylor-seu-claim"],
+          "fact_refs": ["aa-a2zero-2030"]
+        },
+        {
+          "id": "seu_rebuttal_text",
+          "package": "climate_a2zero_seu",
+          "creative_type": "rebuttal",
+          "channel": "text",
+          "headline": "Sustainable Energy Utility response",
+          "feed_variants": ["SIMULATED — Taylor's rebuttal argues that the Sustainable Energy Utility can deliver incremental local solar and storage while broader municipal-power questions continue."],
+          "claim_refs": ["taylor-seu-claim", "rabhi-public-power-plan"]
+        },
+        {
+          "id": "town_hall_invite_text",
+          "package": "excellent_city_services",
+          "creative_type": "event_invite",
+          "channel": "text",
+          "headline": "Ask Taylor about delivery",
+          "feed_variants": ["SIMULATED EVENT — A neighborhood town hall invites questions about housing delivery, road work, water, climate programs, and city service performance."],
+          "place_refs": ["aa-public-library"]
+        },
+        {
+          "id": "town_hall_recap_image",
+          "package": "excellent_city_services",
+          "creative_type": "event_recap",
+          "channel": "image",
+          "headline": "A practical services Q&A",
+          "feed_variants": ["SIMULATED EVENT — A town-hall recap emphasizes resident questions about roads, housing, utilities, public safety, and implementation timelines."],
+          "media_prompt": "Candid civic town-hall recap based on the supplied candidate reference, with residents of varied ages asking practical service questions in a modest community room. Calm discussion and note-taking, no cheering crowd or campaign signage.",
+          "reference_image": "taylor/3.jpg",
+          "place_refs": ["aa-public-library"]
+        }
+      ]
+    }
+  }
+}

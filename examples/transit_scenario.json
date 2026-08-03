@@ -1,0 +1,57 @@
+{
+  "name": "fictional-transit-message-test",
+  "seed": 20260731,
+  "agents": 300,
+  "rounds": 10,
+  "activation_probability": 0.28,
+  "network_degree": 8,
+  "post_probability": 0.12,
+  "max_feed_items": 5,
+  "message_lifetime_rounds": 4,
+  "baseline": {
+    "mean": 0.0,
+    "sd": 0.24
+  },
+  "segment_effects": [],
+  "interest_rules": [
+    {
+      "when": {"employment": "civilian_at_work"},
+      "text": "commuting buses trains transportation jobs reliability"
+    },
+    {
+      "when": {"age_band": "65_plus"},
+      "text": "accessible transportation healthcare community services"
+    },
+    {
+      "when": {"education": "some_college_or_associate"},
+      "text": "education jobs transportation costs"
+    }
+  ],
+  "interventions": [
+    {
+      "id": "reliability-frame",
+      "round": 2,
+      "source": "scenario-input",
+      "text": "Reliable buses can help people reach jobs, schools, and healthcare safely.",
+      "stance": 0.55,
+      "intensity": 0.28,
+      "credibility": 0.62,
+      "reach": 0.68
+    },
+    {
+      "id": "cost-question",
+      "round": 5,
+      "source": "scenario-input",
+      "text": "Would the transit plan improve service enough to justify its cost?",
+      "stance": 0.1,
+      "intensity": 0.12,
+      "credibility": 0.55,
+      "reach": 0.42
+    }
+  ],
+  "report_traits": ["age_band", "education", "income_band", "employment"],
+  "min_cohort_agents": 8,
+  "log_exposures": false,
+  "llm_sample_rate": 0.0
+}
+

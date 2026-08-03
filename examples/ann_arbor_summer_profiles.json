@@ -1,0 +1,3020 @@
+{
+  "population_model": {
+    "assumptions": [
+      "Age-sex totals come from ACS 2020-2024 B01001 and are scaled to the July 2024 QuickFacts population estimate.",
+      "College enrollment totals come from ACS 2020-2024 B14007; the simulation approximates 18-24 college students as undergraduate and 25-34 college students as graduate or professional because the cited table does not directly provide that joint classification.",
+      "Race, Hispanic origin, sex, nativity, and home language are independent margins here; this demo does not infer their real joint distribution."
+    ],
+    "facts_not_used_as_agent_traits": {
+      "bachelors_or_higher_age_25_plus": 0.779,
+      "household_broadband_subscription": 0.939,
+      "median_age": 28,
+      "median_gross_rent_usd": 1649,
+      "median_home_value_usd": 453400,
+      "median_household_income_usd": 82212,
+      "owner_occupied_housing_rate": 0.455
+    },
+    "joint_distribution_note": "Segments are explicit joints; independent_margins are crossed under an independence assumption. Replace with raked local PUMS for production.",
+    "name": "Ann Arbor resident baseline with explicit age/student approximation",
+    "sources": [
+      "https://www.census.gov/quickfacts/fact/table/annarborcitymichigan/HSG860224",
+      "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B01001,B14007,B15003&geo_ids=16000US2603000"
+    ],
+    "target_population": 122925.0,
+    "universe": "All Ann Arbor residents before scenario presence adjustments"
+  },
+  "profile_count": 40,
+  "profiles": [
+    {
+      "description": "Aggregate synthetic archetype for 18\u201324 college-enrolled, white residents in the modeled summer audience.",
+      "expected_swarm_agents": 2.7085540960855456,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.013873211625405495,
+        "low": 0.001459566337451262,
+        "standard_error": 0.002736749383274145
+      },
+      "id": "aa-18-24-college-white-alone",
+      "label": "18\u201324 college-enrolled, White",
+      "modeled_share": 0.004514256826809243,
+      "representative_topics": [
+        "college",
+        "housing",
+        "rent",
+        "jobs",
+        "transit",
+        "social",
+        "media"
+      ],
+      "represented_population": 228.10778739470322,
+      "traits": {
+        "age_student_group": "18_24|college",
+        "race_group": "white_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9449999999999997,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999998,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "white_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5029999999999999,
+            "value": "female"
+          },
+          {
+            "share": 0.49700000000000005,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 18\u201324 college-enrolled, black residents in the modeled summer audience.",
+      "expected_swarm_agents": 0.26211813833085923,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.007203544426260034,
+        "low": 2.6325324455773666e-05,
+        "standard_error": 0.0008531048334479135
+      },
+      "id": "aa-18-24-college-black-alone",
+      "label": "18\u201324 college-enrolled, Black",
+      "modeled_share": 0.0004368635638847654,
+      "representative_topics": [
+        "college",
+        "housing",
+        "rent",
+        "jobs",
+        "transit",
+        "social",
+        "media"
+      ],
+      "represented_population": 22.074947167229343,
+      "traits": {
+        "age_student_group": "18_24|college",
+        "race_group": "black_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9449999999999998,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999998,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "black_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.4970000000000001,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 18\u201324 college-enrolled, asian residents in the modeled summer audience.",
+      "expected_swarm_agents": 0.6195519633274855,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.008285873771354558,
+        "low": 0.00012786243892729844,
+        "standard_error": 0.0013111829076879757
+      },
+      "id": "aa-18-24-college-asian-alone",
+      "label": "18\u201324 college-enrolled, Asian",
+      "modeled_share": 0.0010325866055458093,
+      "representative_topics": [
+        "college",
+        "housing",
+        "rent",
+        "jobs",
+        "transit",
+        "social",
+        "media"
+      ],
+      "represented_population": 52.177147849814816,
+      "traits": {
+        "age_student_group": "18_24|college",
+        "race_group": "asian_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9449999999999998,
+            "value": "no"
+          },
+          {
+            "share": 0.054999999999999986,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999995,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8139999999999998,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "asian_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5029999999999999,
+            "value": "female"
+          },
+          {
+            "share": 0.49699999999999994,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 18\u201324 college-enrolled, multiracial residents in the modeled summer audience.",
+      "expected_swarm_agents": 0.3216904424969636,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.007388522367646132,
+        "low": 3.8658459664017795e-05,
+        "standard_error": 0.0009450425738925055
+      },
+      "id": "aa-18-24-college-two-or-more-races",
+      "label": "18\u201324 college-enrolled, multiracial",
+      "modeled_share": 0.0005361507374949394,
+      "representative_topics": [
+        "college",
+        "housing",
+        "rent",
+        "jobs",
+        "transit",
+        "social",
+        "media"
+      ],
+      "represented_population": 27.09198061432692,
+      "traits": {
+        "age_student_group": "18_24|college",
+        "race_group": "two_or_more_races"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9449999999999998,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999998,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18599999999999997,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "two_or_more_races"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5029999999999999,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 18\u201324 college-enrolled, other-race residents in the modeled summer audience.",
+      "expected_swarm_agents": 0.059572304166104366,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.006557518349975045,
+        "low": 1.493740320003198e-06,
+        "standard_error": 0.0004067704423613939
+      },
+      "id": "aa-18-24-college-other-combined",
+      "label": "18\u201324 college-enrolled, other-race",
+      "modeled_share": 9.928717361017394e-05,
+      "representative_topics": [
+        "college",
+        "housing",
+        "rent",
+        "jobs",
+        "transit",
+        "social",
+        "media"
+      ],
+      "represented_population": 5.017033447097577,
+      "traits": {
+        "age_student_group": "18_24|college",
+        "race_group": "other_combined"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 0.2,
+            "value": "american_indian_alaska_native_alone"
+          },
+          {
+            "share": 0.8,
+            "value": "other_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 18\u201324 nonstudent, white residents in the modeled summer audience.",
+      "expected_swarm_agents": 9.945096081757258,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.030288070563774465,
+        "low": 0.009013058296368212,
+        "standard_error": 0.005212233079132105
+      },
+      "id": "aa-18-24-not-enrolled-white-alone",
+      "label": "18\u201324 nonstudent, White",
+      "modeled_share": 0.016575160136262097,
+      "representative_topics": [
+        "jobs",
+        "housing",
+        "rent",
+        "transit",
+        "community"
+      ],
+      "represented_population": 837.5516168999314,
+      "traits": {
+        "age_student_group": "18_24|not_enrolled",
+        "race_group": "white_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9449999999999997,
+            "value": "no"
+          },
+          {
+            "share": 0.054999999999999986,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999995,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18599999999999997,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8139999999999998,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "white_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5029999999999999,
+            "value": "female"
+          },
+          {
+            "share": 0.49699999999999994,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 18\u201324 nonstudent, black residents in the modeled summer audience.",
+      "expected_swarm_agents": 0.9624286530732826,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.00927370479727176,
+        "low": 0.00027568278221365254,
+        "standard_error": 0.00163374558704909
+      },
+      "id": "aa-18-24-not-enrolled-black-alone",
+      "label": "18\u201324 nonstudent, Black",
+      "modeled_share": 0.0016040477551221377,
+      "representative_topics": [
+        "jobs",
+        "housing",
+        "rent",
+        "transit",
+        "community"
+      ],
+      "represented_population": 81.05338228063849,
+      "traits": {
+        "age_student_group": "18_24|not_enrolled",
+        "race_group": "black_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000002,
+            "value": "no"
+          },
+          {
+            "share": 0.05500000000000001,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7780000000000001,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000006,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000005,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000003,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "black_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5030000000000001,
+            "value": "female"
+          },
+          {
+            "share": 0.4970000000000001,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 18\u201324 nonstudent, asian residents in the modeled summer audience.",
+      "expected_swarm_agents": 2.2748313618095772,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.012778482159344073,
+        "low": 0.0011177507371204843,
+        "standard_error": 0.0025089875110042583
+      },
+      "id": "aa-18-24-not-enrolled-asian-alone",
+      "label": "18\u201324 nonstudent, Asian",
+      "modeled_share": 0.0037913856030159622,
+      "representative_topics": [
+        "jobs",
+        "housing",
+        "rent",
+        "transit",
+        "community"
+      ],
+      "represented_population": 191.58072175423644,
+      "traits": {
+        "age_student_group": "18_24|not_enrolled",
+        "race_group": "asian_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.055000000000000014,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "asian_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 18\u201324 nonstudent, multiracial residents in the modeled summer audience.",
+      "expected_swarm_agents": 1.1811624378626655,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.009884278712473903,
+        "low": 0.00038958308650803575,
+        "standard_error": 0.001809571155986583
+      },
+      "id": "aa-18-24-not-enrolled-two-or-more-races",
+      "label": "18\u201324 nonstudent, multiracial",
+      "modeled_share": 0.0019686040631044423,
+      "representative_topics": [
+        "jobs",
+        "housing",
+        "rent",
+        "transit",
+        "community"
+      ],
+      "represented_population": 99.47460552623818,
+      "traits": {
+        "age_student_group": "18_24|not_enrolled",
+        "race_group": "two_or_more_races"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.05499999999999999,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999998,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18599999999999997,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "two_or_more_races"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49699999999999983,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 18\u201324 nonstudent, other-race residents in the modeled summer audience.",
+      "expected_swarm_agents": 0.2187337847893824,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.00706749026606284,
+        "low": 1.8684967134390516e-05,
+        "standard_error": 0.0007793409680413899
+      },
+      "id": "aa-18-24-not-enrolled-other-combined",
+      "label": "18\u201324 nonstudent, other-race",
+      "modeled_share": 0.00036455630798230403,
+      "representative_topics": [
+        "jobs",
+        "housing",
+        "rent",
+        "transit",
+        "community"
+      ],
+      "represented_population": 18.421223245599656,
+      "traits": {
+        "age_student_group": "18_24|not_enrolled",
+        "race_group": "other_combined"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000002,
+            "value": "no"
+          },
+          {
+            "share": 0.055000000000000014,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7780000000000001,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000006,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000005,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000002,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 0.20000000000000004,
+            "value": "american_indian_alaska_native_alone"
+          },
+          {
+            "share": 0.8000000000000002,
+            "value": "other_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5030000000000002,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 25\u201334 college-enrolled, white residents in the modeled summer audience.",
+      "expected_swarm_agents": 9.560408802216843,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.02946507479910237,
+        "low": 0.00856192068075963,
+        "standard_error": 0.005112097065922182
+      },
+      "id": "aa-25-34-college-white-alone",
+      "label": "25\u201334 college-enrolled, White",
+      "modeled_share": 0.015934014670361405,
+      "representative_topics": [
+        "graduate",
+        "school",
+        "housing",
+        "jobs",
+        "transit",
+        "healthcare"
+      ],
+      "represented_population": 805.154197072995,
+      "traits": {
+        "age_student_group": "25_34|college",
+        "race_group": "white_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9449999999999998,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7780000000000001,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999995,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "white_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49699999999999994,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 25\u201334 college-enrolled, black residents in the modeled summer audience.",
+      "expected_swarm_agents": 0.9252008518274363,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.009168390063606719,
+        "low": 0.0002576942855289496,
+        "standard_error": 0.0016018862065983333
+      },
+      "id": "aa-25-34-college-black-alone",
+      "label": "25\u201334 college-enrolled, Black",
+      "modeled_share": 0.0015420014197123938,
+      "representative_topics": [
+        "graduate",
+        "school",
+        "housing",
+        "jobs",
+        "transit",
+        "healthcare"
+      ],
+      "represented_population": 77.9181481038382,
+      "traits": {
+        "age_student_group": "25_34|college",
+        "race_group": "black_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.055000000000000014,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999998,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "black_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 25\u201334 college-enrolled, asian residents in the modeled summer audience.",
+      "expected_swarm_agents": 2.1868383770466675,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.012553308994171022,
+        "low": 0.001051479903285051,
+        "standard_error": 0.0024601648207174505
+      },
+      "id": "aa-25-34-college-asian-alone",
+      "label": "25\u201334 college-enrolled, Asian",
+      "modeled_share": 0.0036447306284111127,
+      "representative_topics": [
+        "graduate",
+        "school",
+        "housing",
+        "jobs",
+        "transit",
+        "healthcare"
+      ],
+      "represented_population": 184.17016824543578,
+      "traits": {
+        "age_student_group": "25_34|college",
+        "race_group": "asian_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9449999999999998,
+            "value": "no"
+          },
+          {
+            "share": 0.05500000000000001,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "asian_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 25\u201334 college-enrolled, multiracial residents in the modeled summer audience.",
+      "expected_swarm_agents": 1.135473772697308,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.009757843134293438,
+        "low": 0.00036469197289563243,
+        "standard_error": 0.001774295586529813
+      },
+      "id": "aa-25-34-college-two-or-more-races",
+      "label": "25\u201334 college-enrolled, multiracial",
+      "modeled_share": 0.0018924562878288467,
+      "representative_topics": [
+        "graduate",
+        "school",
+        "housing",
+        "jobs",
+        "transit",
+        "healthcare"
+      ],
+      "represented_population": 95.62681812743779,
+      "traits": {
+        "age_student_group": "25_34|college",
+        "race_group": "two_or_more_races"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.055000000000000014,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7780000000000001,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000006,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "two_or_more_races"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49700000000000005,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 25\u201334 college-enrolled, other-race residents in the modeled summer audience.",
+      "expected_swarm_agents": 0.21027292086987187,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.007040818947235231,
+        "low": 1.733282451887603e-05,
+        "standard_error": 0.0007641248256468165
+      },
+      "id": "aa-25-34-college-other-combined",
+      "label": "25\u201334 college-enrolled, other-race",
+      "modeled_share": 0.0003504548681164531,
+      "representative_topics": [
+        "graduate",
+        "school",
+        "housing",
+        "jobs",
+        "transit",
+        "healthcare"
+      ],
+      "represented_population": 17.70867002359959,
+      "traits": {
+        "age_student_group": "25_34|college",
+        "race_group": "other_combined"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.05500000000000001,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7780000000000001,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000003,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 0.20000000000000004,
+            "value": "american_indian_alaska_native_alone"
+          },
+          {
+            "share": 0.8000000000000002,
+            "value": "other_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5030000000000001,
+            "value": "female"
+          },
+          {
+            "share": 0.4970000000000001,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 25\u201334 nonstudent, white residents in the modeled summer audience.",
+      "expected_swarm_agents": 37.70522648319779,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.08517799663996689,
+        "low": 0.046068228059259864,
+        "standard_error": 0.009907313933582714
+      },
+      "id": "aa-25-34-not-enrolled-white-alone",
+      "label": "25\u201334 nonstudent, White",
+      "modeled_share": 0.06284204413866298,
+      "representative_topics": [
+        "jobs",
+        "housing",
+        "childcare",
+        "transit",
+        "community"
+      ],
+      "represented_population": 3175.4417601363534,
+      "traits": {
+        "age_student_group": "25_34|not_enrolled",
+        "race_group": "white_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000003,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8139999999999998,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "white_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49699999999999994,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 25\u201334 nonstudent, black residents in the modeled summer audience.",
+      "expected_swarm_agents": 3.648892885470753,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.01617537690121105,
+        "low": 0.0022719231788308845,
+        "standard_error": 0.003173983733529122
+      },
+      "id": "aa-25-34-not-enrolled-black-alone",
+      "label": "25\u201334 nonstudent, Black",
+      "modeled_share": 0.006081488142451255,
+      "representative_topics": [
+        "jobs",
+        "housing",
+        "childcare",
+        "transit",
+        "community"
+      ],
+      "represented_population": 307.3008154970664,
+      "traits": {
+        "age_student_group": "25_34|not_enrolled",
+        "race_group": "black_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000002,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000003,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "black_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 25\u201334 nonstudent, asian residents in the modeled summer audience.",
+      "expected_swarm_agents": 8.62465591111269,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.027447605266900044,
+        "low": 0.007480057176334471,
+        "standard_error": 0.0048593213484986394
+      },
+      "id": "aa-25-34-not-enrolled-asian-alone",
+      "label": "25\u201334 nonstudent, Asian",
+      "modeled_share": 0.014374426518521149,
+      "representative_topics": [
+        "jobs",
+        "housing",
+        "childcare",
+        "transit",
+        "community"
+      ],
+      "represented_population": 726.3473820839752,
+      "traits": {
+        "age_student_group": "25_34|not_enrolled",
+        "race_group": "asian_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000002,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "asian_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49699999999999994,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 25\u201334 nonstudent, multiracial residents in the modeled summer audience.",
+      "expected_swarm_agents": 4.4781867230777435,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.018143210736017438,
+        "low": 0.0030508164045565988,
+        "standard_error": 0.0035137678135837742
+      },
+      "id": "aa-25-34-not-enrolled-two-or-more-races",
+      "label": "25\u201334 nonstudent, multiracial",
+      "modeled_share": 0.0074636445384629055,
+      "representative_topics": [
+        "jobs",
+        "housing",
+        "childcare",
+        "transit",
+        "community"
+      ],
+      "represented_population": 377.14190992821796,
+      "traits": {
+        "age_student_group": "25_34|not_enrolled",
+        "race_group": "two_or_more_races"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.05499999999999999,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999995,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18599999999999997,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "two_or_more_races"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49699999999999994,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 25\u201334 nonstudent, other-race residents in the modeled summer audience.",
+      "expected_swarm_agents": 0.8292938376069893,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.00889502759087124,
+        "low": 0.00021340048336156332,
+        "standard_error": 0.001516710277601171
+      },
+      "id": "aa-25-34-not-enrolled-other-combined",
+      "label": "25\u201334 nonstudent, other-race",
+      "modeled_share": 0.0013821563960116489,
+      "representative_topics": [
+        "jobs",
+        "housing",
+        "childcare",
+        "transit",
+        "community"
+      ],
+      "represented_population": 69.84109443115146,
+      "traits": {
+        "age_student_group": "25_34|not_enrolled",
+        "race_group": "other_combined"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.05500000000000001,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000003,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 0.19999999999999998,
+            "value": "american_indian_alaska_native_alone"
+          },
+          {
+            "share": 0.7999999999999999,
+            "value": "other_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49699999999999994,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 35\u201344, white residents in the modeled summer audience.",
+      "expected_swarm_agents": 71.10596871250506,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.1468302554441866,
+        "low": 0.09504349156706926,
+        "standard_error": 0.013195033163642535
+      },
+      "id": "aa-35-44-not-enrolled-white-alone",
+      "label": "35\u201344, White",
+      "modeled_share": 0.1185099478541751,
+      "representative_topics": [
+        "schools",
+        "housing",
+        "jobs",
+        "childcare",
+        "transportation"
+      ],
+      "represented_population": 5988.370406560359,
+      "traits": {
+        "age_student_group": "35_44|not_enrolled",
+        "race_group": "white_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999998,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18599999999999997,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8139999999999998,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "white_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5029999999999999,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 35\u201344, black residents in the modeled summer audience.",
+      "expected_swarm_agents": 6.881222778629521,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.02361997281340217,
+        "low": 0.0055332165226425825,
+        "standard_error": 0.004346871182267185
+      },
+      "id": "aa-35-44-not-enrolled-black-alone",
+      "label": "35\u201344, Black",
+      "modeled_share": 0.011468704631049202,
+      "representative_topics": [
+        "schools",
+        "housing",
+        "jobs",
+        "childcare",
+        "transportation"
+      ],
+      "represented_population": 579.5197167639056,
+      "traits": {
+        "age_student_group": "35_44|not_enrolled",
+        "race_group": "black_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "black_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5029999999999999,
+            "value": "female"
+          },
+          {
+            "share": 0.49700000000000005,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 35\u201344, asian residents in the modeled summer audience.",
+      "expected_swarm_agents": 16.264708385851595,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.043413902663746916,
+        "low": 0.016818588930039714,
+        "standard_error": 0.006629858209140398
+      },
+      "id": "aa-35-44-not-enrolled-asian-alone",
+      "label": "35\u201344, Asian",
+      "modeled_share": 0.02710784730975266,
+      "representative_topics": [
+        "schools",
+        "housing",
+        "jobs",
+        "childcare",
+        "transportation"
+      ],
+      "represented_population": 1369.7738759874132,
+      "traits": {
+        "age_student_group": "35_44|not_enrolled",
+        "race_group": "asian_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000003,
+            "value": "no"
+          },
+          {
+            "share": 0.05500000000000001,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000003,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000005,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "asian_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5030000000000001,
+            "value": "female"
+          },
+          {
+            "share": 0.4970000000000001,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 35\u201344, multiracial residents in the modeled summer audience.",
+      "expected_swarm_agents": 8.445137046499868,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.027057858529150304,
+        "low": 0.0072752145165180925,
+        "standard_error": 0.004809212748467949
+      },
+      "id": "aa-35-44-not-enrolled-two-or-more-races",
+      "label": "35\u201344, multiracial",
+      "modeled_share": 0.014075228410833113,
+      "representative_topics": [
+        "schools",
+        "housing",
+        "jobs",
+        "childcare",
+        "transportation"
+      ],
+      "represented_population": 711.228743301157,
+      "traits": {
+        "age_student_group": "35_44|not_enrolled",
+        "race_group": "two_or_more_races"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.05499999999999999,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999998,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18599999999999997,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "two_or_more_races"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49699999999999994,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 35\u201344, other-race residents in the modeled summer audience.",
+      "expected_swarm_agents": 1.5639142678703457,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.010923587666018236,
+        "low": 0.0006179970573061168,
+        "standard_error": 0.0020815578355202024
+      },
+      "id": "aa-35-44-not-enrolled-other-combined",
+      "label": "35\u201344, other-race",
+      "modeled_share": 0.0026065237797839097,
+      "representative_topics": [
+        "schools",
+        "housing",
+        "jobs",
+        "childcare",
+        "transportation"
+      ],
+      "represented_population": 131.70902653725128,
+      "traits": {
+        "age_student_group": "35_44|not_enrolled",
+        "race_group": "other_combined"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 0.2,
+            "value": "american_indian_alaska_native_alone"
+          },
+          {
+            "share": 0.8,
+            "value": "other_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 45\u201354, white residents in the modeled summer audience.",
+      "expected_swarm_agents": 70.60186197214041,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.14591697056965952,
+        "low": 0.09428711056158483,
+        "standard_error": 0.01315444127741919
+      },
+      "id": "aa-45-54-not-enrolled-white-alone",
+      "label": "45\u201354, White",
+      "modeled_share": 0.11766976995356734,
+      "representative_topics": [
+        "jobs",
+        "taxes",
+        "housing",
+        "healthcare",
+        "transportation"
+      ],
+      "represented_population": 5945.915772436003,
+      "traits": {
+        "age_student_group": "45_54|not_enrolled",
+        "race_group": "white_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.055000000000000014,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7780000000000001,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000002,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "white_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.4970000000000001,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 45\u201354, black residents in the modeled summer audience.",
+      "expected_swarm_agents": 6.832438255368425,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.023511372687863845,
+        "low": 0.005480236079147532,
+        "standard_error": 0.004331613302174188
+      },
+      "id": "aa-45-54-not-enrolled-black-alone",
+      "label": "45\u201354, Black",
+      "modeled_share": 0.011387397092280708,
+      "representative_topics": [
+        "jobs",
+        "taxes",
+        "housing",
+        "healthcare",
+        "transportation"
+      ],
+      "represented_population": 575.4112037841292,
+      "traits": {
+        "age_student_group": "45_54|not_enrolled",
+        "race_group": "black_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000003,
+            "value": "no"
+          },
+          {
+            "share": 0.05500000000000002,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7780000000000001,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000006,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000002,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "black_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5030000000000001,
+            "value": "female"
+          },
+          {
+            "share": 0.4970000000000001,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 45\u201354, asian residents in the modeled summer audience.",
+      "expected_swarm_agents": 16.14939951268901,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.04317966297562256,
+        "low": 0.016670910909539732,
+        "standard_error": 0.006606967633502726
+      },
+      "id": "aa-45-54-not-enrolled-asian-alone",
+      "label": "45\u201354, Asian",
+      "modeled_share": 0.026915665854481678,
+      "representative_topics": [
+        "jobs",
+        "taxes",
+        "housing",
+        "healthcare",
+        "transportation"
+      ],
+      "represented_population": 1360.0628453079419,
+      "traits": {
+        "age_student_group": "45_54|not_enrolled",
+        "race_group": "asian_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.05500000000000001,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7780000000000001,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999998,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000002,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "asian_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 45\u201354, multiracial residents in the modeled summer audience.",
+      "expected_swarm_agents": 8.385265131588525,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.02692766731619623,
+        "low": 0.007207102303840305,
+        "standard_error": 0.004792377438890578
+      },
+      "id": "aa-45-54-not-enrolled-two-or-more-races",
+      "label": "45\u201354, multiracial",
+      "modeled_share": 0.013975441885980875,
+      "representative_topics": [
+        "jobs",
+        "taxes",
+        "housing",
+        "healthcare",
+        "transportation"
+      ],
+      "represented_population": 706.1864773714316,
+      "traits": {
+        "age_student_group": "45_54|not_enrolled",
+        "race_group": "two_or_more_races"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9449999999999998,
+            "value": "no"
+          },
+          {
+            "share": 0.054999999999999986,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999995,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18599999999999997,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "two_or_more_races"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5029999999999999,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 45\u201354, other-race residents in the modeled summer audience.",
+      "expected_swarm_agents": 1.552826876220097,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.010893938135409191,
+        "low": 0.0006109237313166663,
+        "standard_error": 0.0020741853090816015
+      },
+      "id": "aa-45-54-not-enrolled-other-combined",
+      "label": "45\u201354, other-race",
+      "modeled_share": 0.0025880447937001614,
+      "representative_topics": [
+        "jobs",
+        "taxes",
+        "housing",
+        "healthcare",
+        "transportation"
+      ],
+      "represented_population": 130.7752735873021,
+      "traits": {
+        "age_student_group": "45_54|not_enrolled",
+        "race_group": "other_combined"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.05499999999999999,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000003,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 0.19999999999999998,
+            "value": "american_indian_alaska_native_alone"
+          },
+          {
+            "share": 0.7999999999999999,
+            "value": "other_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49700000000000005,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 55\u201364, white residents in the modeled summer audience.",
+      "expected_swarm_agents": 78.87883785317639,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.16086264955376633,
+        "low": 0.10675583236142211,
+        "standard_error": 0.013795032595446663
+      },
+      "id": "aa-55-64-not-enrolled-white-alone",
+      "label": "55\u201364, White",
+      "modeled_share": 0.131464729755294,
+      "representative_topics": [
+        "healthcare",
+        "retirement",
+        "taxes",
+        "housing",
+        "community"
+      ],
+      "represented_population": 6642.982394539316,
+      "traits": {
+        "age_student_group": "55_64|not_enrolled",
+        "race_group": "white_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "white_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49699999999999994,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 55\u201364, black residents in the modeled summer audience.",
+      "expected_swarm_agents": 7.633435921275136,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.025283588263321787,
+        "low": 0.006361027031168056,
+        "standard_error": 0.004575393227788504
+      },
+      "id": "aa-55-64-not-enrolled-black-alone",
+      "label": "55\u201364, Black",
+      "modeled_share": 0.012722393202125227,
+      "representative_topics": [
+        "healthcare",
+        "retirement",
+        "taxes",
+        "housing",
+        "community"
+      ],
+      "represented_population": 642.8692639876758,
+      "traits": {
+        "age_student_group": "55_64|not_enrolled",
+        "race_group": "black_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.05499999999999999,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999999,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999998,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "black_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 55\u201364, asian residents in the modeled summer audience.",
+      "expected_swarm_agents": 18.042666723013955,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.04700655747733626,
+        "low": 0.019114759109138763,
+        "standard_error": 0.00697218754240953
+      },
+      "id": "aa-55-64-not-enrolled-asian-alone",
+      "label": "55\u201364, Asian",
+      "modeled_share": 0.03007111120502326,
+      "representative_topics": [
+        "healthcare",
+        "retirement",
+        "taxes",
+        "housing",
+        "community"
+      ],
+      "represented_population": 1519.5091694254154,
+      "traits": {
+        "age_student_group": "55_64|not_enrolled",
+        "race_group": "asian_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7780000000000001,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999998,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18599999999999997,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "asian_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5029999999999999,
+            "value": "female"
+          },
+          {
+            "share": 0.497,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 55\u201364, multiracial residents in the modeled summer audience.",
+      "expected_swarm_agents": 9.368307721564937,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.02905275248528456,
+        "low": 0.008337979691202802,
+        "standard_error": 0.005061299900448752
+      },
+      "id": "aa-55-64-not-enrolled-two-or-more-races",
+      "label": "55\u201364, multiracial",
+      "modeled_share": 0.01561384620260823,
+      "representative_topics": [
+        "healthcare",
+        "retirement",
+        "taxes",
+        "housing",
+        "community"
+      ],
+      "represented_population": 788.9759148939656,
+      "traits": {
+        "age_student_group": "55_64|not_enrolled",
+        "race_group": "two_or_more_races"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.05500000000000001,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000002,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "two_or_more_races"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49700000000000005,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 55\u201364, other-race residents in the modeled summer audience.",
+      "expected_swarm_agents": 1.7348718002898034,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.011377676420143406,
+        "low": 0.00073014147555483,
+        "standard_error": 0.0021920661866638527
+      },
+      "id": "aa-55-64-not-enrolled-other-combined",
+      "label": "55\u201364, other-race",
+      "modeled_share": 0.0028914530004830056,
+      "representative_topics": [
+        "healthcare",
+        "retirement",
+        "taxes",
+        "housing",
+        "community"
+      ],
+      "represented_population": 146.10665090628993,
+      "traits": {
+        "age_student_group": "55_64|not_enrolled",
+        "race_group": "other_combined"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.05500000000000001,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7780000000000002,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000003,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000002,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 0.19999999999999998,
+            "value": "american_indian_alaska_native_alone"
+          },
+          {
+            "share": 0.7999999999999999,
+            "value": "other_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.4970000000000001,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 65+, white residents in the modeled summer audience.",
+      "expected_swarm_agents": 128.69404599892079,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.2490958003062652,
+        "low": 0.18351701056087616,
+        "standard_error": 0.016757291133372713
+      },
+      "id": "aa-65-plus-not-enrolled-white-alone",
+      "label": "65+, White",
+      "modeled_share": 0.21449007666486797,
+      "representative_topics": [
+        "healthcare",
+        "retirement",
+        "accessible",
+        "transportation",
+        "community",
+        "services"
+      ],
+      "represented_population": 10838.29712912583,
+      "traits": {
+        "age_student_group": "65_plus|not_enrolled",
+        "race_group": "white_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000002,
+            "value": "no"
+          },
+          {
+            "share": 0.05500000000000001,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "white_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.4970000000000001,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 65+, black residents in the modeled summer audience.",
+      "expected_swarm_agents": 12.454262516024594,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.0355789533697148,
+        "low": 0.012032855049157588,
+        "standard_error": 0.005820401878862507
+      },
+      "id": "aa-65-plus-not-enrolled-black-alone",
+      "label": "65+, Black",
+      "modeled_share": 0.020757104193374322,
+      "representative_topics": [
+        "healthcare",
+        "retirement",
+        "accessible",
+        "transportation",
+        "community",
+        "services"
+      ],
+      "represented_population": 1048.8674641089515,
+      "traits": {
+        "age_student_group": "65_plus|not_enrolled",
+        "race_group": "black_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9449999999999998,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.7779999999999998,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22199999999999998,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.186,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "black_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.49699999999999994,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 65+, asian residents in the modeled summer audience.",
+      "expected_swarm_agents": 29.43734776514903,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.06939624824669159,
+        "low": 0.03446570663377853,
+        "standard_error": 0.008818082016107136
+      },
+      "id": "aa-65-plus-not-enrolled-asian-alone",
+      "label": "65+, Asian",
+      "modeled_share": 0.04906224627524838,
+      "representative_topics": [
+        "healthcare",
+        "retirement",
+        "accessible",
+        "transportation",
+        "community",
+        "services"
+      ],
+      "represented_population": 2479.1412788029756,
+      "traits": {
+        "age_student_group": "65_plus|not_enrolled",
+        "race_group": "asian_alone"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000002,
+            "value": "no"
+          },
+          {
+            "share": 0.055,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.8140000000000001,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "asian_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.503,
+            "value": "female"
+          },
+          {
+            "share": 0.4970000000000001,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 65+, multiracial residents in the modeled summer audience.",
+      "expected_swarm_agents": 15.284776724211996,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.04141806658185589,
+        "low": 0.015568766247282775,
+        "standard_error": 0.0064324271220620715
+      },
+      "id": "aa-65-plus-not-enrolled-two-or-more-races",
+      "label": "65+, multiracial",
+      "modeled_share": 0.02547462787368666,
+      "representative_topics": [
+        "healthcare",
+        "retirement",
+        "accessible",
+        "transportation",
+        "community",
+        "services"
+      ],
+      "represented_population": 1287.246433224622,
+      "traits": {
+        "age_student_group": "65_plus|not_enrolled",
+        "race_group": "two_or_more_races"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.945,
+            "value": "no"
+          },
+          {
+            "share": 0.055000000000000014,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.222,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 1.0,
+            "value": "two_or_more_races"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5030000000000001,
+            "value": "female"
+          },
+          {
+            "share": 0.49700000000000005,
+            "value": "male"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Aggregate synthetic archetype for 65+, other-race residents in the modeled summer audience.",
+      "expected_swarm_agents": 2.830514208187407,
+      "finite_swarm_interval": {
+        "confidence": 0.95,
+        "high": 0.014176903108768128,
+        "low": 0.0015598223151988702,
+        "standard_error": 0.002797400177140088
+      },
+      "id": "aa-65-plus-not-enrolled-other-combined",
+      "label": "65+, other-race",
+      "modeled_share": 0.004717523680312345,
+      "representative_topics": [
+        "healthcare",
+        "retirement",
+        "accessible",
+        "transportation",
+        "community",
+        "services"
+      ],
+      "represented_population": 238.37896911567074,
+      "traits": {
+        "age_student_group": "65_plus|not_enrolled",
+        "race_group": "other_combined"
+      },
+      "within_profile_distributions": {
+        "hispanic": [
+          {
+            "share": 0.9450000000000001,
+            "value": "no"
+          },
+          {
+            "share": 0.05500000000000001,
+            "value": "yes"
+          }
+        ],
+        "home_language": [
+          {
+            "share": 0.778,
+            "value": "english_only"
+          },
+          {
+            "share": 0.22200000000000006,
+            "value": "non_english"
+          }
+        ],
+        "nativity": [
+          {
+            "share": 0.18600000000000003,
+            "value": "foreign_born"
+          },
+          {
+            "share": 0.814,
+            "value": "us_born"
+          }
+        ],
+        "race": [
+          {
+            "share": 0.20000000000000004,
+            "value": "american_indian_alaska_native_alone"
+          },
+          {
+            "share": 0.8000000000000002,
+            "value": "other_alone"
+          }
+        ],
+        "sex": [
+          {
+            "share": 0.5030000000000001,
+            "value": "female"
+          },
+          {
+            "share": 0.49700000000000005,
+            "value": "male"
+          }
+        ]
+      }
+    }
+  ],
+  "represented_population": 50530.529419597486,
+  "schema": "swarmlab-demographic-archetypes-v1",
+  "swarm_size": 600,
+  "uncertainty": {
+    "confidence": 0.95,
+    "covers": "Monte Carlo representation error at the configured swarm size",
+    "does_not_cover": [
+      "ACS or Census source sampling error",
+      "summer-presence adjustment error",
+      "independence assumptions between supplied margins",
+      "political-opinion or behavioral-model error"
+    ],
+    "interval": "Wilson score interval for a finite independently sampled swarm"
+  },
+  "warnings": [
+    "Profiles are aggregate synthetic cells, not real residents or targeting records.",
+    "Race and age/student structure are crossed; other displayed traits retain the supplied within-cell distributions.",
+    "Political sentiment is intentionally absent from the demographic catalog and must come from explicit priors or observations."
+  ]
+}

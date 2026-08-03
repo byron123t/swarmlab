@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Configured Race · SwarmLab</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="SwarmLab dashboard home">
+        <span class="brand-mark">S</span>
+        <span><strong>SwarmLab</strong><small id="scenario-room">Configured scenario room</small></span>
+      </a>
+      <div class="run-controls">
+        <span id="status-chip" class="status-chip"><i></i><span>Connecting</span></span>
+        <span id="round-label" class="round-label">Round —</span>
+        <a class="button secondary intervention-jump" href="#live-intervention">Inject event / media</a>
+        <button id="pause-button" class="button secondary" type="button">Pause</button>
+        <button id="step-button" class="button secondary" type="button">Step once</button>
+        <button id="replay-button" class="button primary" type="button">New live run</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="notice" role="note">
+        <strong>Synthetic polling, not observed polling.</strong>
+        Shares and win odds come only from simulated agents, declared priors, and diffusion rules; they are not a real forecast.
+      </section>
+
+      <section class="panel trace-replay-panel">
+        <div class="section-heading">
+          <div><span class="eyebrow">Recorded execution</span><h2>Load and step through an exhaustive trace</h2></div>
+          <span id="trace-replay-status" class="quiet-pill">Live state</span>
+        </div>
+        <div class="trace-replay-controls">
+          <label for="recorded-run-select">Recorded run</label>
+          <select id="recorded-run-select"><option value="">No replay bundles found</option></select>
+          <button id="load-replay-button" class="button secondary" type="button" disabled>Load from first round</button>
+          <button id="previous-trace-button" class="button secondary" type="button" disabled>Previous round</button>
+          <button id="next-trace-button" class="button secondary" type="button" disabled>Next round</button>
+          <button id="exit-replay-button" class="button secondary" type="button" disabled>Exit replay</button>
+        </div>
+        <div class="trace-scrubber">
+          <input id="trace-round-slider" type="range" min="0" max="0" value="0" disabled aria-label="Recorded trace round" />
+          <span id="trace-round-copy">No recorded trace loaded.</span>
+        </div>
+        <p id="trace-bundle-copy" class="axis-note">Each new run logs exact per-round dashboard state plus full agents, messages, exposures, metrics, model contexts/actions, operator events, inputs, profiles, and media artifacts.</p>
+      </section>
+
+      <section class="hero panel">
+        <div class="hero-copy">
+          <span class="eyebrow">Live synthetic sentiment</span>
+          <h1 id="race-title">Configured two-candidate race</h1>
+          <p><span id="represented-population">—</span> modeled residents · <span id="agent-count">—</span> weighted agents</p>
+        </div>
+        <div class="progress-block">
+          <div class="progress-meta"><span id="barrier-copy">Initializing operation barrier…</span><span id="progress-copy">0 / 100</span></div>
+          <div class="progress-track"><span id="progress-bar"></span></div>
+        </div>
+      </section>
+
+      <section class="race-grid">
+        <article id="positive-card" class="candidate-card positive-card">
+          <img id="positive-image" alt="" />
+          <div class="candidate-overlay">
+            <span class="candidate-role">Modeled positive axis</span>
+            <h2 id="positive-name">Positive candidate</h2>
+            <strong id="positive-share">—</strong>
+            <span>synthetic likely-voter poll</span>
+          </div>
+        </article>
+
+        <article class="race-center panel">
+          <div class="center-labels"><span id="positive-short">Positive</span><span>Undecided <strong id="undecided-share">—</strong></span><span id="negative-short">Negative</span></div>
+          <div class="share-bar" aria-label="Current synthetic likely-voter polling shares">
+            <span id="positive-bar" class="share-positive"></span>
+            <span id="undecided-bar" class="share-undecided"></span>
+            <span id="negative-bar" class="share-negative"></span>
+          </div>
+          <div class="pulse-grid">
+            <div><span>Mean axis</span><strong id="mean-opinion">—</strong></div>
+            <div><span>Polarization</span><strong id="polarization">—</strong></div>
+            <div><span>Mean vote probability</span><strong id="turnout-probability">—</strong></div>
+            <div><span>Exposures now</span><strong id="exposures">—</strong></div>
+          </div>
+          <div class="odds-grid">
+            <div><span id="positive-odds-name">Positive</span><strong id="positive-win-odds">—</strong><small>model win odds</small></div>
+            <div><span id="negative-odds-name">Negative</span><strong id="negative-win-odds">—</strong><small>model win odds</small></div>
+          </div>
+          <p class="axis-note">Polling weights each agent by current vote probability. Win odds include an explicit model-error term and remain synthetic—not a forecast.</p>
+          <p id="initial-poll-note" class="axis-note">Round-zero preferences initialize from the configured population prior.</p>
+          <p id="incumbency-note" class="axis-note">Incumbency prior initializes with the population.</p>
+        </article>
+
+        <article id="negative-card" class="candidate-card negative-card">
+          <img id="negative-image" alt="" />
+          <div class="candidate-overlay">
+            <span class="candidate-role">Modeled negative axis</span>
+            <h2 id="negative-name">Negative candidate</h2>
+            <strong id="negative-share">—</strong>
+            <span>synthetic likely-voter poll</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="panel chart-panel">
+          <div class="section-heading">
+            <div><span class="eyebrow">Temporal view</span><h2>Agent polling through the run</h2></div>
+            <div class="legend"><span id="positive-legend" class="positive-dot">Positive</span><span class="undecided-dot">Undecided</span><span id="negative-legend" class="negative-dot">Negative</span></div>
+          </div>
+          <div id="chart" class="chart" aria-label="Temporal race sentiment chart"></div>
+          <p id="chart-note" class="chart-note">Candidate shares and undecided movement update after each committed backend round.</p>
+        </article>
+
+        <article class="panel activity-panel">
+          <div class="section-heading">
+            <div><span class="eyebrow">Swarm activity</span><h2>Latest events</h2></div>
+            <span id="event-count" class="quiet-pill">0 posts</span>
+          </div>
+          <div class="round-workload" aria-label="Backend work completed in the current round">
+            <div><span>Active agents</span><strong id="step-active">0</strong></div>
+            <div><span>Exposures</span><strong id="step-exposures">0</strong></div>
+            <div><span>Posts</span><strong id="step-posts">0</strong></div>
+            <div><span>Activities</span><strong id="step-activities">0</strong></div>
+            <div><span>Replies</span><strong id="step-replies">0</strong></div>
+            <div><span>Injections</span><strong id="step-injections">0</strong></div>
+          </div>
+          <ol id="event-list" class="event-list"><li class="empty">Waiting for the swarm…</li></ol>
+        </article>
+      </section>
+
+      <section class="interaction-grid">
+        <article id="live-intervention" class="panel custom-event-panel">
+          <div class="section-heading">
+            <div><span class="eyebrow">Live intervention</span><h2>Describe a custom event</h2></div>
+            <span id="custom-event-status" class="quiet-pill">Pause to enable</span>
+          </div>
+          <p class="evaluation-note">While paused, raw text enters exactly as submitted and remains candidate-neutral in the rule layer, while Luna delegates may still react to it. <strong>Luna + queue</strong> explicitly structures candidate, stance, credibility, and reach. Image generation sends the raw description to GPT Image 2; resident Luna agents inspect the completed image next round.</p>
+          <label class="event-composer-label" for="custom-event-description">Operator event description</label>
+          <textarea id="custom-event-description" rows="5" maxlength="2000" placeholder="Example: A crowded services town hall focuses on water-main repairs, road schedules, and whether promised projects are being delivered."></textarea>
+          <div class="event-composer-actions">
+            <small id="custom-event-help">Raw text requires only a paused, unfinished run. Luna actions require <code>--llm-agents</code>; image generation additionally requires <code>--live-media</code>.</small>
+            <div class="event-composer-buttons">
+              <button id="custom-event-button" class="button secondary" type="button" disabled>Queue raw text</button>
+              <button id="custom-luna-event-button" class="button secondary" type="button" disabled>Luna + queue</button>
+              <button id="custom-media-button" class="button primary" type="button" disabled>Generate image + queue</button>
+            </div>
+          </div>
+          <div id="custom-event-history" class="custom-event-history"><p class="empty">No operator events queued.</p></div>
+        </article>
+
+        <article class="panel feed-panel">
+          <div class="section-heading">
+            <div><span class="eyebrow">Resident communication</span><h2>Posts and replies</h2></div>
+            <span id="feed-count" class="quiet-pill">0 messages</span>
+          </div>
+          <div id="social-feed" class="social-feed"><p class="empty">Resident posts appear after the first committed round.</p></div>
+        </article>
+      </section>
+
+      <section class="panel network-panel">
+        <div class="section-heading network-heading">
+          <div><span class="eyebrow">Social topology</span><h2>Resident network and event diffusion</h2></div>
+          <label class="network-event-control" for="network-event-select">Overlay
+            <select id="network-event-select"><option value="">All network activity</option></select>
+          </label>
+        </div>
+        <div class="network-summary">
+          <span id="network-summary-copy">Network nodes and ties appear after the simulation initializes.</span>
+          <span class="network-legend"><i class="network-viewer-dot"></i> viewed <i class="network-actor-dot"></i> shared/replied <i class="network-active-dot"></i> active tie <i class="network-luna-dot"></i> Luna delegate</span>
+        </div>
+        <div class="network-canvas-wrap">
+          <canvas id="social-network-canvas" width="1200" height="560" aria-label="Interactive social network graph"></canvas>
+          <div id="network-node-detail" class="network-node-detail">Select an event overlay, then click a resident node for details.</div>
+        </div>
+        <p class="axis-note">Horizontal position is current candidate sentiment; vertical position is stable persona jitter. Faint lines are configured social ties. Blue lines are observed resident-to-resident transmissions from the latest activity window; red lines belong to the selected event. The topology revision is committed with every backend state change.</p>
+      </section>
+
+      <section class="evaluation-grid">
+        <article class="panel society-panel">
+          <div class="section-heading">
+            <div><span class="eyebrow">LLM in the loop</span><h2>Routed resident delegates</h2></div>
+            <span id="society-status" class="quiet-pill">Disabled</span>
+          </div>
+          <div class="pulse-grid society-stats">
+            <div><span>Delegates</span><strong id="society-delegates">0</strong></div>
+            <div><span>Model calls</span><strong id="society-calls">0</strong></div>
+            <div><span>Tool actions</span><strong id="society-actions">0</strong></div>
+            <div><span>Cache hits</span><strong id="society-cache-hits">0</strong></div>
+            <div><span>Rule-approximated turns</span><strong id="society-skipped">0</strong></div>
+            <div><span>Feed items read</span><strong id="society-feed-items">0</strong></div>
+            <div><span>Action opportunities</span><strong id="society-action-opportunities">0</strong></div>
+            <div><span>Public actions</span><strong id="society-public-actions">0</strong></div>
+            <div><span>Graph nodes</span><strong id="graph-nodes">0</strong></div>
+            <div><span>Social edges</span><strong id="graph-edges">0</strong></div>
+            <div><span>Meme lineages</span><strong id="meme-lineages">0</strong></div>
+          </div>
+          <p id="society-error" class="axis-note"></p>
+          <ol id="society-action-list" class="event-list compact"><li class="empty">Start with <code>--llm-agents</code> to enable tool-using delegates.</li></ol>
+          <div class="spread-heading"><strong>Network propagation</strong><span>Broadcast roots, local replies, and reshares</span></div>
+          <div id="memetic-diffusion" class="strategy-spread"><p class="empty">Cascades appear after messages receive exposure.</p></div>
+        </article>
+
+        <article class="panel vote-panel">
+          <div class="section-heading">
+            <div><span class="eyebrow">Terminal action</span><h2>Final synthetic ballot</h2></div>
+            <span id="vote-status" class="quiet-pill">Awaiting final round</span>
+          </div>
+          <div class="vote-split">
+            <div><span id="vote-positive-name">Positive</span><strong id="vote-positive">—</strong></div>
+            <div><span id="vote-negative-name">Negative</span><strong id="vote-negative">—</strong></div>
+          </div>
+          <div class="share-bar vote-bar"><span id="vote-positive-bar" class="share-positive"></span><span id="vote-negative-bar" class="share-negative"></span></div>
+          <div id="winner-banner" class="winner-banner">Final modeled result appears after all agents answer.</div>
+          <div class="final-response-grid">
+            <div><span>Asked</span><strong id="vote-asked">—</strong></div>
+            <div><span>Will vote</span><strong id="vote-yes">—</strong></div>
+            <div><span>Will not</span><strong id="vote-no">—</strong></div>
+            <div><span>Choice undecided</span><strong id="vote-undecided">—</strong></div>
+          </div>
+          <p id="vote-method" class="axis-note">Votes use a recency-weighted heuristic after five simulated days; they are not a forecast.</p>
+          <div class="spread-heading"><strong>Decision factors</strong><span>Primary modeled reasons across individual residents</span></div>
+          <div id="vote-reasons" class="strategy-spread"><p class="empty">Resident reasoning appears with polling state.</p></div>
+        </article>
+
+        <article class="panel treatment-panel">
+          <div class="section-heading">
+            <div><span class="eyebrow">Main evaluation</span><h2>Media → resident → swarm</h2></div>
+          </div>
+          <p class="evaluation-note">Tracks which cached images Luna resident agents viewed, what tools they chose, and subsequent attributed swarm movement.</p>
+          <div id="evaluation-results" class="evaluation-results"><p class="empty">Media-aware resident actions appear at Luna checkpoints.</p></div>
+          <div class="spread-heading"><strong>Creative impact log</strong><span>Exposure movement, turnout association, and same-round odds</span></div>
+          <div id="strategy-impact" class="strategy-impact"><p class="empty">Creative diagnostics appear after the first scheduled stimulus.</p></div>
+          <div class="spread-heading"><strong>Ideas in motion</strong><span>Reposts, cascade depth, and immediate descriptive axis shift</span></div>
+          <div id="strategy-spread" class="strategy-spread"><p class="empty">Strategy packages enter across the five-day run.</p></div>
+          <div class="spread-heading"><strong>Civic events</strong><span>Attendance, configured uncertainty, and bounded movement</span></div>
+          <div id="campaign-events" class="campaign-events"><p class="empty">Configured forums and town halls enter during the five-day run.</p></div>
+        </article>
+      </section>
+
+      <section class="panel final-impact-panel">
+        <div class="section-heading impact-heading">
+          <div>
+            <span class="eyebrow">Candidate impact audit</span>
+            <h2>What moved the selected candidate</h2>
+            <p>Ranks individual top-level posts, complete media cascades, and replies using exact exposure-level poll movement and the final ballot's temporal weighting.</p>
+          </div>
+          <div class="impact-controls">
+            <label for="impact-candidate-select">Candidate</label>
+            <select id="impact-candidate-select" aria-label="Candidate to audit"></select>
+            <label for="impact-mode-select">Ranking</label>
+            <select id="impact-mode-select" aria-label="Impact ranking method">
+              <option value="immediate">Immediate poll push</option>
+              <option value="final">Final vote estimate</option>
+            </select>
+          </div>
+        </div>
+        <div id="candidate-impact-status" class="impact-method-note">Impact rankings appear after political messages receive exposure.</div>
+        <div class="candidate-impact-grid">
+          <article>
+            <div class="spread-heading"><strong>Top-level posts</strong><span>Campaign seeds and standalone resident posts</span></div>
+            <div id="candidate-impact-posts" class="candidate-impact-list"><p class="empty">No attributed posts yet.</p></div>
+          </article>
+          <article>
+            <div class="spread-heading"><strong>Media cascades</strong><span>Source media plus every carrying reply</span></div>
+            <div id="candidate-impact-media" class="candidate-impact-list"><p class="empty">No attributed media yet.</p></div>
+          </article>
+          <article>
+            <div class="spread-heading"><strong>Replies</strong><span>Individual neighbor and Luna responses</span></div>
+            <div id="candidate-impact-replies" class="candidate-impact-list"><p class="empty">No attributed replies yet.</p></div>
+          </article>
+        </div>
+        <p id="candidate-impact-warning" class="axis-note">These are synthetic within-model diagnostics, not empirical causal effects.</p>
+      </section>
+
+      <section class="panel media-panel">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Pre-generated GPT Image 2</span>
+            <h2>Synthetic media lab</h2>
+            <p>The separate <code>pregen-media</code> command builds GPT Image 2 artifacts only. During simulation checkpoints, Luna resident agents inspect scheduled cached images and choose their own social actions.</p>
+          </div>
+          <span id="media-mode" class="quiet-pill">Cache status</span>
+        </div>
+        <div id="media-grid" class="media-grid"></div>
+      </section>
+
+      <section class="panel profiles-panel">
+        <div class="section-heading profiles-heading">
+          <div>
+            <span class="eyebrow">Synthetic population</span>
+            <h2 id="profile-heading">Deep resident personas</h2>
+            <p id="profile-description">Weighted fictional archetypes allocate every resident agent. Their homes, families, routines, social ties, live sentiment, activities, and turnout probabilities drive the swarm.</p>
+          </div>
+          <div class="profile-filters">
+            <select id="age-filter" aria-label="Filter profiles by age"><option value="">All age groups</option></select>
+            <select id="race-filter" aria-label="Filter profiles by race"><option value="">All race groups</option></select>
+          </div>
+        </div>
+        <div id="demographic-audit-summary" class="demographic-audit-summary">
+          <p class="empty">Calculating source, summer-target, agent, and persona proportions…</p>
+        </div>
+        <div id="demographic-headlines" class="demographic-headlines"></div>
+        <details class="demographic-margins">
+          <summary>Inspect every demographic margin</summary>
+          <div id="demographic-margin-list"></div>
+        </details>
+        <details class="demographic-margins persona-aggregates">
+          <summary>Inspect aggregate households, housing, pets, preferences, and media habits</summary>
+          <div id="persona-aggregate-list"></div>
+        </details>
+        <div class="profile-key">
+          <span>Resident and life context</span><span>Household and home</span><span>Swarm allocation</span><span>Sentiment and turnout</span>
+        </div>
+        <div id="profile-list" class="profile-list"><p class="empty">Building weighted archetypes…</p></div>
+        <details class="method-note">
+          <summary>What the uncertainty does—and does not—mean</summary>
+          <p id="uncertainty-copy">Each resident agent is assigned once to a configured or generated archetype. Finite-swarm allocation uncertainty excludes source, seasonal, behavioral, and turnout-model error.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <span>SwarmLab · local, auditable, synthetic</span>
+      <span id="updated-at">Not yet updated</span>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

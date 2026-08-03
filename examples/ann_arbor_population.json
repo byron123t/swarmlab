@@ -1,0 +1,84 @@
+{
+  "name": "Ann Arbor resident baseline with explicit age/student approximation",
+  "universe": "All Ann Arbor residents before scenario presence adjustments",
+  "target_population": 122925,
+  "segments": [
+    {
+      "weight": 15179,
+      "traits": {"age_band": "under_18", "student": "other_school", "student_level": "not_college"},
+      "interest_text": "schools parks family community"
+    },
+    {
+      "weight": 33205,
+      "traits": {"age_band": "18_24", "student": "college", "student_level": "undergraduate"},
+      "interest_text": "college housing rent jobs transit social media"
+    },
+    {
+      "weight": 6096,
+      "traits": {"age_band": "18_24", "student": "not_enrolled", "student_level": "not_college"},
+      "interest_text": "jobs housing rent transit community"
+    },
+    {
+      "weight": 9767,
+      "traits": {"age_band": "25_34", "student": "college", "student_level": "graduate_or_professional"},
+      "interest_text": "graduate school housing jobs transit healthcare"
+    },
+    {
+      "weight": 10272,
+      "traits": {"age_band": "25_34", "student": "not_enrolled", "student_level": "not_college"},
+      "interest_text": "jobs housing childcare transit community"
+    },
+    {
+      "weight": 12453,
+      "traits": {"age_band": "35_44", "student": "not_enrolled", "student_level": "not_college"},
+      "interest_text": "schools housing jobs childcare transportation"
+    },
+    {
+      "weight": 9617,
+      "traits": {"age_band": "45_54", "student": "not_enrolled", "student_level": "not_college"},
+      "interest_text": "jobs taxes housing healthcare transportation"
+    },
+    {
+      "weight": 9670,
+      "traits": {"age_band": "55_64", "student": "not_enrolled", "student_level": "not_college"},
+      "interest_text": "healthcare retirement taxes housing community"
+    },
+    {
+      "weight": 15777,
+      "traits": {"age_band": "65_plus", "student": "not_enrolled", "student_level": "not_college"},
+      "interest_text": "healthcare retirement accessible transportation community services"
+    }
+  ],
+  "independent_margins": {
+    "sex": {"female": 0.503, "male": 0.497},
+    "race": {
+      "white_alone": 0.682,
+      "black_alone": 0.066,
+      "american_indian_alaska_native_alone": 0.003,
+      "asian_alone": 0.156,
+      "other_alone": 0.012,
+      "two_or_more_races": 0.081
+    },
+    "hispanic": {"yes": 0.055, "no": 0.945},
+    "nativity": {"foreign_born": 0.186, "us_born": 0.814},
+    "home_language": {"non_english": 0.222, "english_only": 0.778}
+  },
+  "facts_not_used_as_agent_traits": {
+    "median_age": 28,
+    "bachelors_or_higher_age_25_plus": 0.779,
+    "owner_occupied_housing_rate": 0.455,
+    "median_home_value_usd": 453400,
+    "median_gross_rent_usd": 1649,
+    "median_household_income_usd": 82212,
+    "household_broadband_subscription": 0.939
+  },
+  "assumptions": [
+    "Age-sex totals come from ACS 2020-2024 B01001 and are scaled to the July 2024 QuickFacts population estimate.",
+    "College enrollment totals come from ACS 2020-2024 B14007; the simulation approximates 18-24 college students as undergraduate and 25-34 college students as graduate or professional because the cited table does not directly provide that joint classification.",
+    "Race, Hispanic origin, sex, nativity, and home language are independent margins here; this demo does not infer their real joint distribution."
+  ],
+  "sources": [
+    "https://www.census.gov/quickfacts/fact/table/annarborcitymichigan/HSG860224",
+    "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B01001,B14007,B15003&geo_ids=16000US2603000"
+  ]
+}
